@@ -4,6 +4,200 @@
 Liste des règles d'audit
 ------------------------
 
+<<<<<<< HEAD
+* *link:Modeler_audit_rules_R1000.asciidoc[R1000]* : Un Model Element ne peut pas s'abstraire lui-même.
+* *link:Modeler_audit_rules_R1010.asciidoc[R1010]* : Les Partitions racines d'une Activity ne doivent pas avoir de Super-Partition.
+* *link:Modeler_audit_rules_R1020.asciidoc[R1020]* : La source et la cible d'un Flow doivent être contenues dans le même Structured Activity Node.
+* *link:Modeler_audit_rules_R1030.asciidoc[R1030]* : La source et la cible d'un Flow doivent appartenir à la même Activity.
+* *link:Modeler_audit_rules_R1040.asciidoc[R1040]* : Un Activity Parameter Node doit être représenté par un Behavior Parameter appartenant à la même Activity.
+* *link:Modeler_audit_rules_R1050.asciidoc[R1050]* : Un Activity Parameter Node doit avoir soit des flux entrants, soit des flux sortants.
+* *link:Modeler_audit_rules_R1060.asciidoc[R1060]* : Un Activity Parameter Node sans flux entrant et ayant un ou plusieurs flux sortants doit avoir un Behavior Parameter avec passage de paramètres “Entrée” ou “Entrée/Sortie”.
+* *link:Modeler_audit_rules_R1070.asciidoc[R1070]* : Un Activity Parameter Node sans flux sortant et ayant un ou plusieurs flux entrants doit avoir un Behavior Parameter avec passage de paramètres “Sortie” ou “Entrée/Sortie”.
+* *link:Modeler_audit_rules_R1080.asciidoc[R1080]* : Les Partitions de même niveau doivent représenter des Parts appartenant au même Classifier.
+* *link:Modeler_audit_rules_R1090.asciidoc[R1090]* : Si une Sub-Partition est non-externe et représente un Classifier alors le Classifier représenté doit être imbriqué dans le Classifier représenté par sa Super-Partition ou être l'extrémité d'une composition avec celui-ci.
+* *link:Modeler_audit_rules_R1100.asciidoc[R1100]* : Si une Sub-Partition représente une Part imbriqué dans un Classifier alors sa Super-Partition doit représenter le Classifier ou une instance de celui-ci.
+* *link:Modeler_audit_rules_R1110.asciidoc[R1110]* : Les Pins d'un Call Behavior Action doivent correspondre un pour un à des paramètres “in”, “out”, “inout” ou “return” du Behaviour appelé.
+* *link:Modeler_audit_rules_R1130.asciidoc[R1130]* : Le type et la cardinalité maximum du Pin d'un Call Action doivent correspondre au type et à la cardinalité maximum du paramètre représenté.
+* *link:Modeler_audit_rules_R1140.asciidoc[R1140]* : Les Pins d'un Call Operation Action doivent correspondre un pour un à des paramètres “in”, “inout”, “out” ou “return” de l'‘opération appelée.
+* *link:Modeler_audit_rules_R1150.asciidoc[R1150]* : Le Call Operation Action ou le Send Signal Action ne doit pas avoir plus d'un Pin cible.
+* *link:Modeler_audit_rules_R1160.asciidoc[R1160]* : Un Pin cible ne peut être contenu que par un Call Operation Action ou un Send Signal Action.
+* *link:Modeler_audit_rules_R1170.asciidoc[R1170]* : Le type du Pin cible doit être le propiétaire de l'‘operation.
+* *link:Modeler_audit_rules_R1180.asciidoc[R1180]* : Les Control Flows ne doivent pas avoir d'Object Node à leurs extrémités, sauf dans le cas des Object Nodes de type control.
+* *link:Modeler_audit_rules_R1190.asciidoc[R1190]* : Le Decision-Merge Node est à la fois utilisé en tant que noeud de Decision et en tant que noeud de Merge.
+* *link:Modeler_audit_rules_R1200.asciidoc[R1200]* : Les flux entrants et sortants d'un Decision-Merge Node doivent être tous des Object Flows ou tous des Control Flows.
+* *link:Modeler_audit_rules_R1230.asciidoc[R1230]* : Seuls les Control Flows peuvent avoir des Initial Nodes comme source.
+* *link:Modeler_audit_rules_R1250.asciidoc[R1250]* : Si un Fork/Join Node a un Object Flow dans ses flux d'entrée, il doit avoir un Object Flow dans ses flux de sortie et vice versa. (Même chose pour les Control Flows)
+* *link:Modeler_audit_rules_R1280.asciidoc[R1280]* : Les Object Flows ne peuvent pas connecter des Actions.
+* *link:Modeler_audit_rules_R1290.asciidoc[R1290]* : Les Object Nodes connectés par un Object Flow, avec des Control Nodes intervenants facultatifs, doivent avoir des types compatibles. En particulier, le type de l'Object Node en aval doit être le même ou un super-type du type de l'Object Node en amont.
+* *link:Modeler_audit_rules_R1300.asciidoc[R1300]* : Les Object Nodes connectés par un Object Flow, avec des Control Nodes intervenants facultatifs, doivent avoir les mêmes limites supérieures.
+* *link:Modeler_audit_rules_R1310.asciidoc[R1310]* : Un flux à poids constant ne peut pas cibler un Object Node ni mener à un Object Node en aval sans action d'intervention et ayant une limite supérieure inférieure au poids.
+* *link:Modeler_audit_rules_R1320.asciidoc[R1320]* : Un Object Flow ne doit pas être à la fois multi-cast et multi-receive.
+* *link:Modeler_audit_rules_R1350.asciidoc[R1350]* : Si un Object Node a un ‘Filtre de séléction’ alors l'Object Node doit être ordonné et vice versa.
+* *link:Modeler_audit_rules_R1360.asciidoc[R1360]* : Les Input Pins ne peuvent avoir des flux sortants que si les deux conditions suivantes sont remplies : (1) Ils se trouvent sur des Actions qui sont des Structured Nodes, et (2) Ces flux doivent cibler un noeud contenu par le Structured Node.
+* *link:Modeler_audit_rules_R1370.asciidoc[R1370]* : Les Output Pins ne peuvent avoir des flux entrants que si les deux conditions suivants sont remplies : (1) Ils se trouvent sur des Actions qui sont des Structured Nodes, et (2) Ces flux doivent partir d'un noeud contenu par le Structured Node.
+* *link:Modeler_audit_rules_R1380.asciidoc[R1380]* : Les Pins d'un Send Signal Action doivent correspondre un pour un à des Attributs du Signal envoyé.
+* *link:Modeler_audit_rules_R1390.asciidoc[R1390]* : La cardinalité maximum d'un Pin d'argument doit être la même que pour l'Attribut représenté.
+* *link:Modeler_audit_rules_R1400.asciidoc[R1400]* : Un Activity Parameter Node doit appartenir à une Activity.
+* *link:Modeler_audit_rules_R1410.asciidoc[R1410]* : Sur une Association, seule une des extrémités peut ête de type agregation ou composition.
+* *link:Modeler_audit_rules_R1420.asciidoc[R1420]* : Un Acteur ou un UseCase ne peut pas avoir d'associations n-aire.
+* *link:Modeler_audit_rules_R1430.asciidoc[R1430]* : Les multiplicités doivent être cohérentes: La multiplicité min ne peut être * et doit être inférieur à la multiplicité max.
+* *link:Modeler_audit_rules_R1450.asciidoc[R1450]* : Si une association est une composition, alors la multiplicité max de l'autre extrémité doit être 1.
+* *link:Modeler_audit_rules_R1460.asciidoc[R1460]* : Une association publique venant d'un Classifier publique ne peut pas cibler un Classifier privé ou protégé.
+* *link:Modeler_audit_rules_R1470.asciidoc[R1470]* : Le nom des qualifieurs d'une association doivent être uniques.
+* *link:Modeler_audit_rules_R1480.asciidoc[R1480]* : Un Attribut doit être typé par un type primitif.
+* *link:Modeler_audit_rules_R1490.asciidoc[R1490]* : Dans une instance, le type d'un attribute instancié doit être dans la class instantiée ou dans ses classes parentes.
+* *link:Modeler_audit_rules_R1500.asciidoc[R1500]* : Dans une instance, le nom d'un attribut instancié doit être le même que l'attribut correspondant.
+* *link:Modeler_audit_rules_R1520.asciidoc[R1520]* : Le nom d'une BindableInstance doit être unique dans son Classifier.
+* *link:Modeler_audit_rules_R1530.asciidoc[R1530]* : Une association ou un port devrait avoir un nom.
+* *link:Modeler_audit_rules_R1540.asciidoc[R1540]* : Une Bindable Instance ne peut se reprèsenter elle même, directement ou indirectement.
+* *link:Modeler_audit_rules_R1550.asciidoc[R1550]* : Si une Bindable Instance a un type et représente une Feature, alors le type de l'instance doit être compatible avec cette Feature.
+* *link:Modeler_audit_rules_R1560.asciidoc[R1560]* : Les sous classes d'une classe active doivent être actives.
+* *link:Modeler_audit_rules_R1580.asciidoc[R1580]* : Les Attributs, les Associations et les Operations ne peuvent pas être à la fois abstraits et de classe.
+* *link:Modeler_audit_rules_R1590.asciidoc[R1590]* : Les General Class primitives ne peuvent pas avoir d'associations.
+* *link:Modeler_audit_rules_R1600.asciidoc[R1600]* : Une classe primitive ne peut avoir de collaboration.
+* *link:Modeler_audit_rules_R1610.asciidoc[R1610]* : Une classe primitive ne peux pas avoir de machine à états.
+* *link:Modeler_audit_rules_R1620.asciidoc[R1620]* : Un Classifier non abtsrait ne peut pas avoir de méthodes abstraites.
+* *link:Modeler_audit_rules_R1640.asciidoc[R1640]* : Il ne peut y avoir plus d'un ElementImport entre deux NameSpace ou entre une Operation et un NameSPace.
+* *link:Modeler_audit_rules_R1650.asciidoc[R1650]* : Une énumération ne peut pas être abstraite.
+* *link:Modeler_audit_rules_R1660.asciidoc[R1660]* : Une énumération est toujours primitive.
+* *link:Modeler_audit_rules_R1670.asciidoc[R1670]* : Les Enumeration Litteral d'une énumération doivent avoir un nom unique.
+* *link:Modeler_audit_rules_R1680.asciidoc[R1680]* : Le champ ‘Called operation’ doit être défini pour un Event de type Call, tandis que le champ ‘Instanciated signal’ doit être vide.
+* *link:Modeler_audit_rules_R1690.asciidoc[R1690]* : Le champ ‘Expression’ d'un Event de type Change doit être défini, tandis que les champs ‘Called operation’ et ‘Instanciated signal’ doivent être vides.
+* *link:Modeler_audit_rules_R1700.asciidoc[R1700]* : Le champ ‘Instantiated signal’ d'un Event de type Signal doit être défini, tandis que les champs ‘Called operation’ et ‘Expression’ doivent être vides.
+* *link:Modeler_audit_rules_R1710.asciidoc[R1710]* : Le champ ‘Expression’ d'un Event de type Time doit être défini, tandis que les champs ‘Called operation’ et ‘Instanciated signal’ doivent être vides.
+* *link:Modeler_audit_rules_R1720.asciidoc[R1720]* : Un Namespace abstrait devrait seulement hériter d'un autre Namespace abstrait.
+* *link:Modeler_audit_rules_R1730.asciidoc[R1730]* : Une généralisation doit être créée entre deux éléments de modèles du même type, sauf dans le cas d'un signal, qui peut spécialiser soit un signal soit une classe.
+* *link:Modeler_audit_rules_R1740.asciidoc[R1740]* : Un Information Flow doit convoyer de l'information.
+* *link:Modeler_audit_rules_R1750.asciidoc[R1750]* : Les répétitions de noms sont interdites pour les Atrribute Links.
+* *link:Modeler_audit_rules_R1760.asciidoc[R1760]* : Il ne peut y avoir d'incohérénce dans les multiplictés d'une instance.
+* *link:Modeler_audit_rules_R1780.asciidoc[R1780]* : Le nom d'une instance doit être unique dans son Namespace.
+* *link:Modeler_audit_rules_R1790.asciidoc[R1790]* : Une instance doit avoir un nom ou l'association d'instanciation doit être définie.
+* *link:Modeler_audit_rules_R1800.asciidoc[R1800]* : Si l'Operator est opt, loop, break, ou neg, il ne peut y avoir plus d'une Operand.
+* *link:Modeler_audit_rules_R1810.asciidoc[R1810]* : Une Gate (réelle) sur un InteractionUse doit référencer une Gate (formelle) de l'interaction référencée.
+* *link:Modeler_audit_rules_R1820.asciidoc[R1820]* : Une Gate ne peut pas couvrir une lifeline.
+* *link:Modeler_audit_rules_R1830.asciidoc[R1830]* : Une PartDecompoistion ne peut pas recevoir de messages de type ‘create’ ou ‘destroy’.
+* *link:Modeler_audit_rules_R1860.asciidoc[R1860]* : Sur une Interface, la visibilité des Features doit être publique.
+* *link:Modeler_audit_rules_R1870.asciidoc[R1870]* : Une Interface ne peut pas être implémentée deux fois par la même classe ou le même composant.
+* *link:Modeler_audit_rules_R1910.asciidoc[R1910]* : Un lien qui instancie une association doit être cohérent avec cette association.
+* *link:Modeler_audit_rules_R1950.asciidoc[R1950]* : Les messages de type ‘reply’ ne peuvent pas invoquer une opération.
+* *link:Modeler_audit_rules_R1960.asciidoc[R1960]* : Un Message doit porter le même nom que l'opération qu'il invoque.
+* *link:Modeler_audit_rules_R1970.asciidoc[R1970]* : Un TemplateParameterSubsitution doit référencer un TemplateParameter.
+* *link:Modeler_audit_rules_R1980.asciidoc[R1980]* : Les noms des attributs et des extrémité d'association d'un Classifier doivent être uniques.
+* *link:Modeler_audit_rules_R1990.asciidoc[R1990]* : Les noms des attributs et des rôles hérités par un Classifier doivent être uniques.
+* *link:Modeler_audit_rules_R2010.asciidoc[R2010]* : Dans un Dictionaire, le nom de chaque élément doit être unique.
+* *link:Modeler_audit_rules_R2030.asciidoc[R2030]* : Dans un PropertyContainer, le nom de chaque EnumeratedPropertyType doit être unique.
+* *link:Modeler_audit_rules_R2050.asciidoc[R2050]* : Certains éléments doivent avoir un nom.
+* *link:Modeler_audit_rules_R2060.asciidoc[R2060]* : Le nom d'un Namespace doit être unique dans son Namespace.
+* *link:Modeler_audit_rules_R2080.asciidoc[R2080]* : Dans un PropertySet, le nom de chaque Property doit être unique.
+* *link:Modeler_audit_rules_R2100.asciidoc[R2100]* : Dans un EnumeratedPropertyType, le nom de chaque PropertyEnumerationLiteral doit être unique.
+* *link:Modeler_audit_rules_R2120.asciidoc[R2120]* : Dans un PropertyContainer, le nom de chaque PropertySet doit être unique.
+* *link:Modeler_audit_rules_R2140.asciidoc[R2140]* : Dans un PropertyContainer, le nom de chaque PropertyType doit être unique.
+* *link:Modeler_audit_rules_R2160.asciidoc[R2160]* : Dans un Conteneur Analyste, le nom de chaque élément doit être unique.
+* *link:Modeler_audit_rules_R2170.asciidoc[R2170]* : Le nom d'un comportement doit être unique dans son NameSpace.
+* *link:Modeler_audit_rules_R2180.asciidoc[R2180]* : Il ne peut y avoir de cycles dans le graphe d'héritage d'un Namespace.
+* *link:Modeler_audit_rules_R2190.asciidoc[R2190]* : Il ne peut y avoir qu'une généralisation entre deux Namespaces.
+* *link:Modeler_audit_rules_R2200.asciidoc[R2200]* : Un NameSPace ne peut pas dériver et importer un autre Namespace.
+* *link:Modeler_audit_rules_R2210.asciidoc[R2210]* : Un Namespace feuille ne peut pas être dérivé.
+* *link:Modeler_audit_rules_R2220.asciidoc[R2220]* : Un Namespace feuille ne peut pas être abstrait
+* *link:Modeler_audit_rules_R2230.asciidoc[R2230]* : Un Namespace racine ne peut pas hériter d'un autre Namespace.
+* *link:Modeler_audit_rules_R2240.asciidoc[R2240]* : Il ne peut y avoir de cycle de dépendance inter-package/inter-component.
+* *link:Modeler_audit_rules_R2250.asciidoc[R2250]* : Toutes les opérations d'un Classifier doivent avoir des signatures diffèrentes des opérations publiques et protègèes hèritèes. Sauf en ce qui concerne les constructeurs, les destructeurs, et les opérations dèrivèes.
+* *link:Modeler_audit_rules_R2260.asciidoc[R2260]* : Chaque opération d'un Classifier doivent avoir une signature différente.
+* *link:Modeler_audit_rules_R2270.asciidoc[R2270]* : Toutes les collaborations d'une opération doivent avoir des noms différents.
+* *link:Modeler_audit_rules_R2330.asciidoc[R2330]* : Tous les paramètres d'une opération doivent avoir des noms différents.
+* *link:Modeler_audit_rules_R2340.asciidoc[R2340]* : Un opération redéfinie doit appartenir a un parent on a une interface implémentée par le parent de l'opération.
+* *link:Modeler_audit_rules_R2350.asciidoc[R2350]* : Une Opération privée ne peut être redéfinie.
+* *link:Modeler_audit_rules_R2360.asciidoc[R2360]* : La visibilité d'une opération ne peut être plus grande que la visbilité de l'opération qu'elle redéfinie.
+* *link:Modeler_audit_rules_R2370.asciidoc[R2370]* : Une opération de classe (statique) ne peut être redéfinie.
+* *link:Modeler_audit_rules_R2380.asciidoc[R2380]* : Une opération abstraite ne peut redéfinir une opération concrete.
+* *link:Modeler_audit_rules_R2390.asciidoc[R2390]* : Un constructeur ne peut pas avoir de paramètre de retour.
+* *link:Modeler_audit_rules_R2400.asciidoc[R2400]* : Un destructeur ne peux pas avoir de paramètre.
+* *link:Modeler_audit_rules_R2410.asciidoc[R2410]* : Une opération ne peut pas avoir les deux stéréotypes ‘create’ et ‘destroy’ à la fois.
+* *link:Modeler_audit_rules_R2420.asciidoc[R2420]* : Une opération doit avoir la même signature que l'opération qu'elle redéfinie.
+* *link:Modeler_audit_rules_R2430.asciidoc[R2430]* : Toutes les machines à états d'une opération doivent avoir des noms différents.
+* *link:Modeler_audit_rules_R2440.asciidoc[R2440]* : Une opération ne peut pas appartenir a une énumération
+* *link:Modeler_audit_rules_R2450.asciidoc[R2450]* : Un Package ne peut pas avoir de liens d'héritage.
+* *link:Modeler_audit_rules_R2470.asciidoc[R2470]* : Un NameSpace ne peut avoir plus d'un lien PackageImport vers un package.
+* *link:Modeler_audit_rules_R2500.asciidoc[R2500]* : Un paramètre ‘out’ ne peut pas avoir de valeur par défaut.
+* *link:Modeler_audit_rules_R2510.asciidoc[R2510]* : Il ne peut y avoir de lien direct entre deux ports.
+* *link:Modeler_audit_rules_R2520.asciidoc[R2520]* : Si un Port a une delegation vers une part, il doit fournir au moins une interface.
+* *link:Modeler_audit_rules_R2530.asciidoc[R2530]* : Si un port reçoit une delegation d'une part, il doit fournir au moins une interface.
+* *link:Modeler_audit_rules_R2540.asciidoc[R2540]* : Les Interfaces fournies par un port doivent être implèmentèes par la classe qui type ce port.
+* *link:Modeler_audit_rules_R2550.asciidoc[R2550]* : Si un Port est un Behavior Port, les Interfaces qu'il fourni doivent être implèmentèes par la classe auquel il appartient.
+* *link:Modeler_audit_rules_R2560.asciidoc[R2560]* : Un Behaviour Port doit fournir au moins une Interface.
+* *link:Modeler_audit_rules_R2570.asciidoc[R2570]* : Le type d'un Behavior Port doit être soit la classe auquel il appartient soit non dèfini.
+* *link:Modeler_audit_rules_R2580.asciidoc[R2580]* : Une région ne peut pas contenir plus d'un état de type deep history.
+* *link:Modeler_audit_rules_R2590.asciidoc[R2590]* : Une région ne peut pas contenir plus d'un état initial.
+* *link:Modeler_audit_rules_R2600.asciidoc[R2600]* : Une machine à états ou un état ne peut pas contenir deux états ayant le même nom.
+* *link:Modeler_audit_rules_R2610.asciidoc[R2610]* : Seul les états représentant une sous machine peuvent avoir des états de type connection point reference.
+* *link:Modeler_audit_rules_R2620.asciidoc[R2620]* : Les états représentant une sous machine ne peuvent avoir d'états de type entry ou exit point définis.
+* *link:Modeler_audit_rules_R2630.asciidoc[R2630]* : Une région ne peut pas contenir plus d'un état de type shallow history.
+* *link:Modeler_audit_rules_R2640.asciidoc[R2640]* : Le contexte d'une machine à états ne peut pas être une Interface.
+* *link:Modeler_audit_rules_R2650.asciidoc[R2650]* : Le contexte d'une machine à états protocolaire doit être un Classifier.
+* *link:Modeler_audit_rules_R2660.asciidoc[R2660]* : Un état d'une machine à états protocolaire ne doit pas avoir de ‘entry’, ‘exit’, ou ‘do’ actions d'activité.
+* *link:Modeler_audit_rules_R2670.asciidoc[R2670]* : Une machine à états protocolaire ne peut pas avoir d'états historiques.
+* *link:Modeler_audit_rules_R2680.asciidoc[R2680]* : Le nombre de paramètres d'une TaggedValue doit être égal au nombr de paramètres définis dans la déclaration de la TaggedValue.
+* *link:Modeler_audit_rules_R2690.asciidoc[R2690]* : Un élément ne peut avoir un TemplateBindind vers lui même.
+* *link:Modeler_audit_rules_R2700.asciidoc[R2700]* : Un TemplateBinding ne peut substituer un TemplateParameter de l'élément instancié qu'une seule fois.
+* *link:Modeler_audit_rules_R2720.asciidoc[R2720]* : Un TemplateBinding doit être entre deux éléments de même type ou entre une Class et un DataType.
+* *link:Modeler_audit_rules_R2730.asciidoc[R2730]* : Un TemplateBinding doit substituer tous les TemplateParameters de l'élément instantié, et les TemplateParameterSubstitution doivent être définis dans le même ordre que les TemplateParameters.
+* *link:Modeler_audit_rules_R2740.asciidoc[R2740]* : Dans un TemplateBinding, les TemplateParameterSubstitution doivent appartenir à l'élement instancié;
+* *link:Modeler_audit_rules_R2750.asciidoc[R2750]* : Une transition ayant pour origine un état de fork ou join ne doit pas avoir de guard ou de trigger.
+* *link:Modeler_audit_rules_R2760.asciidoc[R2760]* : Une transition partant d'un fork doit toujours ciblé un état.
+* *link:Modeler_audit_rules_R2770.asciidoc[R2770]* : Une transition ciblant un join doit toujour partir d'un état.
+* *link:Modeler_audit_rules_R2780.asciidoc[R2780]* : Les transitions ciblant des pseudo états ne peuvent pas avoir de trigger (à l'exception de ceux venant du pseudostate initial).
+* *link:Modeler_audit_rules_R2790.asciidoc[R2790]* : Une transiton d'une région à une autre dans le mêmé état n'est pas autorisée.
+* *link:Modeler_audit_rules_R2800.asciidoc[R2800]* : Un état initial ne peut pas avoir plus d'une transition sortante.
+* *link:Modeler_audit_rules_R2810.asciidoc[R2810]* : Les états historiques ne peuvent pas avoir plus d'une transition sortante.
+* *link:Modeler_audit_rules_R2820.asciidoc[R2820]* : La cible d'une transition ne peut pas êtres un état initial.
+* *link:Modeler_audit_rules_R2830.asciidoc[R2830]* : La source d'une transition ne peut pas être un état final.
+* *link:Modeler_audit_rules_R2840.asciidoc[R2840]* : Une transition ne devrait avoir qu'un des éléments suivants definis: Processed, Effects, or BehaviorEffet.
+* *link:Modeler_audit_rules_R2850.asciidoc[R2850]* : Un élément ne peut avoir une dépendence de type usage vers lui-même.
+* *link:Modeler_audit_rules_R2860.asciidoc[R2860]* : Il ne peut y avoir qu'une seule relation d'extension/inclusion entre deux Use Cases.
+* *link:Modeler_audit_rules_R2870.asciidoc[R2870]* : Il ne peut y avoir de cycle de relation d'extension entre Use Cases.
+* *link:Modeler_audit_rules_R2880.asciidoc[R2880]* : Il ne peut y avoir de cycle de relation d'inclusion entre Use Cases.
+* *link:Modeler_audit_rules_R2890.asciidoc[R2890]* : Un lien de communication ne peut avoir le même élément pour source et pour cible.
+* *link:Modeler_audit_rules_R2900.asciidoc[R2900]* : Une relation d'extension doit référencer au moins un Extension Point.
+* *link:Modeler_audit_rules_R2910.asciidoc[R2910]* : Une relation d'extension ne peut référencer que des Extension Points appartenant au Use Case cible.
+* *link:Modeler_audit_rules_R2920.asciidoc[R2920]* : Un Extension Point ne peut être référencé que par une relation d'extension.
+* *link:Modeler_audit_rules_R2930.asciidoc[R2930]* : Un Message ou CommunicationMessage ne peut pas avoir un Signal et une Opération défini en même temps.
+* *link:Modeler_audit_rules_R2940.asciidoc[R2940]* : Toutes les transitions arrivant sur un join doivent venir d'état de différentes régions au sein d'un même état.
+* *link:Modeler_audit_rules_R2950.asciidoc[R2950]* : Toutes les transitions sortant d'un fork doivent cibler difrérentes régions au sein d'un même état.
+* *link:Modeler_audit_rules_R2960.asciidoc[R2960]* : Les dépendances de type ‘synonyme’, ‘antonyme’, ‘contexte’, et ‘type de’, doivent relier deux termes.
+* *link:Modeler_audit_rules_R2970.asciidoc[R2970]* : Une dépendance de type ‘assignation’ doit venir d'un acteur,d'une interface, d'un paquet, ou d'un processus, et cibler un objectif.
+* *link:Modeler_audit_rules_R2980.asciidoc[R2980]* : Une dépendance de type ‘mesure’ doit partir d'un élément de modèle et ciblé un objectif.
+* *link:Modeler_audit_rules_R2990.asciidoc[R2990]* : Une dépendance de type ‘garantie’ doit partir d'une exigence et cibler un objectif.
+* *link:Modeler_audit_rules_R3000.asciidoc[R3000]* : Une dépendance de type ‘influence’ doit relier deux objectifs.
+* *link:Modeler_audit_rules_R3010.asciidoc[R3010]* : Une dépendance de type ‘reference’ doit partir d'une règle métier et cibler un terme.
+* *link:Modeler_audit_rules_R3020.asciidoc[R3020]* : Une dépendance de type ‘relation’ doit relier deux règles métier ou deux termes.
+* *link:Modeler_audit_rules_R3030.asciidoc[R3030]* : Une dépendance de type ‘rafine’ doit soit: 1) partir d'un élément de model et cibler une exigence 2) partir d'une règle d'exigence, d'une activité ou d'une opération et cibler un règle métier.
+* *link:Modeler_audit_rules_R3040.asciidoc[R3040]* : Une dépendance de type ‘implémente’ doit partir d'un processus ou d'une classe et cibler une règle métier.
+* *link:Modeler_audit_rules_R3050.asciidoc[R3050]* : Une dépendance de type ‘partie’ doit relier deux exigences ou deux objectifs.
+* *link:Modeler_audit_rules_R3060.asciidoc[R3060]* : Une dépendance de type ‘satisfait’ ou ‘vérifie’ doit partir d'une élément de modèle et cibler une exigence.
+* *link:Modeler_audit_rules_R3070.asciidoc[R3070]* : Une dépendance de type ‘derive’ doit partir d'un cas d'utilisation ou d'une exigence et cibler une exigence.
+* *link:Modeler_audit_rules_R3080.asciidoc[R3080]* : Tout les FlowNodes doivent faire partie d'une séquence commençant par un StartEvent et finissant par un EndEvent.
+* *link:Modeler_audit_rules_R3090.asciidoc[R3090]* : Un SequenceFlow ne peut avoir sa source et sa destination dans des Process différents.
+* *link:Modeler_audit_rules_R3100.asciidoc[R3100]* : Un SequenceFlow dans un SubProcess doit avoir sa source et sa destination dans ce SubProcess.
+* *link:Modeler_audit_rules_R3110.asciidoc[R3110]* : Un SequenceFlow ne peut pas cibler un StartEvent ou venir d'un EndEvent.
+* *link:Modeler_audit_rules_R3120.asciidoc[R3120]* : Un LinkThrowEvent doit toujours être relié à un LinkCatchEvent.
+* *link:Modeler_audit_rules_R3130.asciidoc[R3130]* : Un MessageFlow ne peut cibler un EndEvent ou un IntermediateThrowEvent, ni venir d'un StartEvent ou d'un IntermediateCatchEvent.
+* *link:Modeler_audit_rules_R3140.asciidoc[R3140]* : Un SequenceFlow sortant doit avoir une garde nulle.
+* *link:Modeler_audit_rules_R3150.asciidoc[R3150]* : Un MessageFlow ne peut lier deux éléments d'un même Process.
+* *link:Modeler_audit_rules_R3160.asciidoc[R3160]* : Un MessageFlow ne peut avoir une Gateway comme source ou comme cible.
+* *link:Modeler_audit_rules_R3180.asciidoc[R3180]* : Un FlowElement (et respectivement un BaseElement) ne peut avoir un SequenceFlow (respectivement un MessageFlow) vers lui-même.
+* *link:Modeler_audit_rules_R3190.asciidoc[R3190]* : Un DataAssociation ne peut avoir un DataOutput comme source et ne peut cibler un DataInput.
+* *link:Modeler_audit_rules_R3200.asciidoc[R3200]* : Un LinkThrowEvent doit avoir le même nom que le LinkCatchEvent auquel il est relié.
+* *link:Modeler_audit_rules_R3220.asciidoc[R3220]* : Un SequenceFlow sortant d'un EventBasedGateway doit cibler un IntermediaryCatchEvent.
+* *link:Modeler_audit_rules_R3230.asciidoc[R3230]* : Tous les SequenceFlows sortant d'une ExclusiveGateway doivent avoir une garde sauf pour celui par defaut.
+* *link:Modeler_audit_rules_R3250.asciidoc[R3250]* : Les Process et SubProcess doivent avoir au moins un StartEvent et un EndEvent.
+* *link:Modeler_audit_rules_R3260.asciidoc[R3260]* : Le modèle ne doit pas réferencer d'éléments manquants.
+* *link:Modeler_audit_rules_R3270.asciidoc[R3270]* : Le State d'un BpmnItemAwareElement doit appartenir à la GeneralClass qu'il représente.
+* *link:Modeler_audit_rules_R3300.asciidoc[R3300]* : Les éléments Analyste ne peuvent pas avoir un nom vide.
+* *link:Modeler_audit_rules_R3310.asciidoc[R3310]* : Les dépendances doivent être créées dans le sens recommandé.
+* *link:Modeler_audit_rules_R3320.asciidoc[R3320]* : Un MessageFlow doit partir d'un SendTask/ThrowEvent/Participant et arriver sur un ReceiveTask/CatchEvent/Participant.
+* *link:Modeler_audit_rules_R4000.asciidoc[R4000]* : Les relations doivent respecter la norme ArchiMate.
+* *link:Modeler_audit_rules_R4010.asciidoc[R4010]* : Les relations entrantes et/ou sortantes d'une Jonction doivent être de même type.
+=======
 * *<<Modeler_audit_rules_R1000#,R1000>>* : Un Model Element ne peut pas s'abstraire lui-même.
 * *<<Modeler_audit_rules_R1010.asciidoc#,R1010>>* : Les Partitions racines d'une Activity ne doivent pas avoir de Super-Partition.
 * *<<Modeler_audit_rules_R1020.asciidoc#,R1020>>* : La source et la cible d'un Flow doivent être contenues dans le même Structured Activity Node.
@@ -196,3 +390,4 @@ Liste des règles d'audit
 * *<<Modeler_audit_rules_R3320.asciidoc#,R3320>>* : Un MessageFlow doit partir d'un SendTask/ThrowEvent/Participant et arriver sur un ReceiveTask/CatchEvent/Participant.
 * *<<Modeler_audit_rules_R4000.asciidoc#,R4000>>* : Les relations doivent respecter la norme ArchiMate.
 * *<<Modeler_audit_rules_R4010.asciidoc#,R4010>>* : Les relations entrantes et/ou sortantes d'une Jonction doivent être de même type.
+>>>>>>> d0fda844d54ae48cbd17faeb0f3bffd5b963e3f6
