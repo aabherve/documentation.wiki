@@ -1,0 +1,40 @@
+<<#,>>
+
+[[r1140]]
+R1140
+-----
+
+<<#,>>
+
+[[résumé]]
+Résumé
+++++++
+
+Les _Pin_ d’une _CallOperationAction_ doivent correspondre aux _Parameter_ de l’__Operation__ appelée.
+
+<<#,>>
+
+[[détails]]
+Détails
++++++++
+
+__Contraintes UML__:
+
+* Le nombre de _InputPin_ du _CallOperationAction_ et le nombre de _Parameter_ de type « _in »_ et « _inout »_ de l’__Operation__ doivent être égaux.
+* Le nombre de _OutputPin_ du _CallOperationAction_ et le nombre de _Parameter_ de retour et de type « _out »_ et « _inout »_ de l’__Operation__ doivent être égaux.
+
+__Exemple__:
+
+image:images/Modeler_audit_rules_R1140_image001.png[image]
+
+La _CallOperationAction_ “**createProject**” est invalide car le _Parameter_ “**projectPriority**” de l’__Operation__ “**createProject**” appelée ne correspond pas à un de ses __Pins__.
+
+<<#,>>
+
+[[tips]]
+Tips
+++++
+
+* Les _Parameter_ dont la valeur est donnée par une constante peuvent être représentés par un _ValuePin_ plutôt qu’un simple __InputPin__.
+* Les _Parameter_ de type « _inout_ » doivent être représentés par un _InputPin_ pour l’aspect « _in_ » et un _OutputPin_ pour l’aspect « _out_ ».
+* Les _Parameter_ de retour doivent être représentés par un __OutputPin__.

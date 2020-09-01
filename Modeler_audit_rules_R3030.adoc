@@ -1,0 +1,35 @@
+<<#,>>
+
+[[r3030]]
+R3030
+-----
+
+<<#,>>
+
+[[résumé]]
+Résumé
+++++++
+
+Une _Dependency_ de type _<<refine>>_ doit soit :
+
+\1) partir d'un _ModelElement_ et cibler un _Requirement_
+
+\2) partir d'une __BusinessRule__, d'une _Activity_ ou d'une _Operation_ et cibler une BusinessRule.
+
+\3) partir d'un _ModelElement_ et cibler un élément __Archimate__.
+
+<<#,>>
+
+[[détails]]
+Détails
++++++++
+
+Une _Dependency_ de type _<<refine>>_ indique qu’un _ModelElement_ est utilisé pour raffiner un _Requirement_ ou une B_usinessRule__. Par exemple, un diagramme de__ UseCase __ou d’__Activité _peut être utilisé pour raffiner un_ Requirement_ fonctionnel basé sur du texte.
+
+<<#,>>
+
+[[conseils]]
+Conseils
+++++++++
+
+Si vous avez une _Dependency_ de type _<<refine >>_ qui n’est pas entre deux éléments compatibles, vous devriez la supprimer.

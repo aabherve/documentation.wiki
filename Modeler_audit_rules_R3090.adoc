@@ -1,0 +1,29 @@
+<<#,>>
+
+[[r3090]]
+R3090
+-----
+
+<<#,>>
+
+[[résumé]]
+Résumé
+++++++
+
+Un _Sequence Flow_ ne peut pas avoir sa source et sa cible dans des _Process_ différents.
+
+<<#,>>
+
+[[détails]]
+Détails
++++++++
+
+Les Process BPMN représentent des flux indépendants. C’est pour cette raison qu’une séquence ne peut pas démarrer dans un _Process_ et finir dans un autre __Process__, ou avoir une partie de sa séquence dans un autre __Process__.
+
+<<#,>>
+
+[[conseils]]
+Conseils
+++++++++
+
+Si vous avez une séquence qui appartient à plusieurs __Process__, vous devriez regrouper vos _Lanes_ dans un seul __Process__, ou bien utiliser un système de communication à base de _Message Flows_ pour communiquer entre les deux __Process__.

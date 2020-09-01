@@ -1,0 +1,29 @@
+<<#,>>
+
+[[r2120]]
+R2120
+-----
+
+<<#,>>
+
+[[résumé]]
+Résumé
+++++++
+
+Dans un __PropertyContainer__, le nom de chaque _PropertySet_ doit être unique.
+
+<<#,>>
+
+[[détails]]
+Détails
++++++++
+
+Avoir plusieurs éléments portant les mêmes noms peut être déroutant.
+
+<<#,>>
+
+[[conseils]]
+Conseils
+++++++++
+
+Renommez chaque élément ayant un nom dupliqué.

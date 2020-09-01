@@ -1,0 +1,31 @@
+<<#,>>
+
+[[r3130]]
+R3130
+-----
+
+<<#,>>
+
+[[résumé]]
+Résumé
+++++++
+
+Un _MessageFlow_ ne peut pas cibler un _EndEvent_ ou un __IntermediateThrowEvent__, ni avoir comme source un _StartEvent_ ou un __IntermediateCatchEvent__.
+
+<<#,>>
+
+[[détails]]
+Détails
++++++++
+
+Un _StartEvent_ démarre une séquence et ne peut pas avoir de messages sortants. Réciproquement, un EndEvent termine une séquence et ne peut pas avoir de messages entrants.
+
+Un nœud de type _CatchEvent_ attrape les messages mais ne peut pas en envoyer, tandis qu’un ThrowEvent envoie des messages mais ne peut pas en recevoir.
+
+<<#,>>
+
+[[conseils]]
+Conseils
+++++++++
+
+Si vous avez des liens sortant d'un _StartEvent_ ou arrivant sur un __EndEvent__, vous devez les supprimer. Si vous avez des messages entrant sur un __ThrowEvent__, vous devriez le changer en __CatchEvent__, ou bien si vous avez des messages sortant d’un __CatchEvent__, vous devriez en faire un __ThrowEvent__.

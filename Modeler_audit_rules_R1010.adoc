@@ -1,0 +1,31 @@
+<<#,>>
+
+[[r1010]]
+R1010
+-----
+
+<<#,>>
+
+[[résumé]]
+Résumé
+++++++
+
+Une _ActivityPartition_ ne peut pas être contenue à  la fois par une _Activity_ et par une __ActivityPartition__.
+
+<<#,>>
+
+[[détails]]
+Détails
++++++++
+
+L'__ActivityPartition__ en cause est à la fois contenue dans une autre _ActivityPartition_ à (via la relation __SuperPartition__) et dans une _Activity_ (via la relation __InActivity__), alors que ces deux relations doivent être exclusives l'une de l'autre.
+
+<<#,>>
+
+[[conseils]]
+Conseils
+++++++++
+
+Cette rêgle est le plus souvent activée par un module (ou une macro) défaillant. Veuillez contacter l'auteur du module pour qu'il procèdde à une correction.
+
+Cette erreur peut être corrigée manuellement en déplaçant l'__ActivityPartition__ concernée afin qu'elle soit directement sous l'__Activity__ puis en la déplaçant à nouveau à sa place.

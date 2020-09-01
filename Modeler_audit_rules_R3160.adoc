@@ -1,0 +1,29 @@
+<<#,>>
+
+[[r3160]]
+R3160
+-----
+
+<<#,>>
+
+[[résumé]]
+Résumé
+++++++
+
+Un _MessageFlow_ ne peut pas avoir de Gateway comme source ou cible.
+
+<<#,>>
+
+[[détails]]
+Détails
++++++++
+
+Les _Gateways_ sont des nœuds de contrôle qui contrôlent le flux d’une séquence, elles ne peuvent être reliées que par des __SequenceFlow__.
+
+<<#,>>
+
+[[tips]]
+Tips
+++++
+
+Si vous avez des _MessageFlow_ reliant des __Gateways__, vous devriez les changer en __SequenceFlow__.

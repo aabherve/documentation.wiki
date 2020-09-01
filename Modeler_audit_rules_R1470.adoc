@@ -1,0 +1,29 @@
+<<#,>>
+
+[[r1470]]
+R1470
+-----
+
+<<#,>>
+
+[[résumé]]
+Résumé
+++++++
+
+Le nom de chaque qualifier doit être unique.
+
+<<#,>>
+
+[[détails]]
+Détails
++++++++
+
+Avoir plusieurs qualifiers avec le même nom peut porter à confusion, de plus la plupart des langages de programmation ne supporte pas la duplication des noms sur les qualifiers.
+
+<<#,>>
+
+[[conseils]]
+Conseils
+++++++++
+
+Donnez un nom unique à chaque qualifier de votre __AssociationEnd__.

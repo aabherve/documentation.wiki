@@ -1,0 +1,29 @@
+<<#,>>
+
+[[r1640]]
+R1640
+-----
+
+<<#,>>
+
+[[résumé]]
+Résumé
+++++++
+
+Il ne peut y avoir plus d'un _ElementImport_ entre deux _NameSpace_ ou entre une _Operation_ et un __NameSpace__.
+
+<<#,>>
+
+[[détails]]
+Détails
++++++++
+
+Importer le même _NameSpace_ plusieurs fois ne sert à rien en UML.
+
+<<#,>>
+
+[[conseils]]
+Conseils
+++++++++
+
+Supprimez tous les liens d’import en trop.

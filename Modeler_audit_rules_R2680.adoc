@@ -1,0 +1,29 @@
+<<#,>>
+
+[[r2680]]
+R2680
+-----
+
+<<#,>>
+
+[[résumé]]
+Résumé
+++++++
+
+Le nombre d’éléments d’une _TaggedValue_ doit être le même que le nombre de paramètres définis dans sa déclaration.
+
+<<#,>>
+
+[[détails]]
+Détails
++++++++
+
+Le _TagType_ d’une _TaggedValue_ défini le nombre de paramètres qu’elle peut avoir.
+
+<<#,>>
+
+[[conseils]]
+Conseils
+++++++++
+
+Vérifiez le nombre de paramètres de la _TaggedValue_ incriminée.

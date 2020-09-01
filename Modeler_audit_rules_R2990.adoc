@@ -1,0 +1,29 @@
+<<#,>>
+
+[[r2990]]
+R2990
+-----
+
+<<#,>>
+
+[[résumé]]
+Résumé
+++++++
+
+Une _Dependency_ de type _<<guarantee>>_ doit aller d’un _Requirement_ vers un __Goal__.
+
+<<#,>>
+
+[[détails]]
+Détails
++++++++
+
+Une _Dependency_ de type _<<guarantee>>_ indique que la satisfaction d’une Exigence permet de garantir l’accomplissement d’un __Goal__.
+
+<<#,>>
+
+[[conseils]]
+Conseils
+++++++++
+
+Si vous avez une _Dependency_ de type _<<guarantee>>_ qui n’est pas entre un _Requirement_ et un __Goal__, vous devriez la supprimer ou la modifier.

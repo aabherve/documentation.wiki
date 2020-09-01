@@ -1,0 +1,29 @@
+<<#,>>
+
+[[r1520]]
+R1520
+-----
+
+<<#,>>
+
+[[résumé]]
+Résumé
+++++++
+
+Le nom d’une _BindableInstance_ doit être unique dans son __Classifier__.
+
+<<#,>>
+
+[[détails]]
+Détails
++++++++
+
+Avoir plusieurs Parts avec le même nom dans un même _Classifier_ est interdit par la spécification du langage UML.
+
+<<#,>>
+
+[[conseils]]
+Conseils
+++++++++
+
+Assurez vous que toutes les Parts ont un nom unique dans leur __Classifier__.

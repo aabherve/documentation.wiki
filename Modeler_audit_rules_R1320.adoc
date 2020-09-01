@@ -1,0 +1,29 @@
+<<#,>>
+
+[[r1320]]
+R1320
+-----
+
+<<#,>>
+
+[[résumé]]
+Résumé
+++++++
+
+Un _ObjectFlow_ ne peut pas être à la fois multireceive et multicast.
+
+<<#,>>
+
+[[détails]]
+Détails
++++++++
+
+Les propriétés multicast et multireceive sont utilisées avec des _ActivityPartitions_ pour modéliser des flux entre comportements qui sont la responsabilité d’objets déterminés par un mécanisme de type publication/souscription.
+
+<<#,>>
+
+[[conseils]]
+Conseils
+++++++++
+
+Si vous rencontrez une erreur R1320, vérifiez que l’__ObjectFlow__ n’ait pas ses propriétés multicast et multireceive activées toutes les deux. Ces propriétés peuvent être modifiées par le biais de la vue « Element » lorsque l’__ObjectFlow__ est sélectionné.

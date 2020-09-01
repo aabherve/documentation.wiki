@@ -1,0 +1,31 @@
+<<#,>>
+
+[[r2210]]
+R2210
+-----
+
+<<#,>>
+
+[[résumé]]
+Résumé
+++++++
+
+Un _NameSpace_ feuille ne peut pas être hérité.
+
+<<#,>>
+
+[[détails]]
+Détails
++++++++
+
+Un _NameSpace_ feuille (final) ne peut pas être dérivé.
+
+<<#,>>
+
+[[conseils]]
+Conseils
+++++++++
+
+* Mettez le _NameSpace_ non final.
+* Faites hériter les _NameSpaces_ fils du _NameSpace_ parent de la feuille.
+* Supprimez le lien d’héritage.

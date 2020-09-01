@@ -1,0 +1,31 @@
+<<#,>>
+
+[[r1860]]
+R1860
+-----
+
+<<#,>>
+
+[[résumé]]
+Résumé
+++++++
+
+Dans une __Interface__, toutes les _Features_ doivent être publiques.
+
+<<#,>>
+
+[[détails]]
+Détails
++++++++
+
+Une _Interface_ est par définition un contrat public.
+
+Toutes ses _Features_ doivent donc être publiques.
+
+<<#,>>
+
+[[conseils]]
+Conseils
+++++++++
+
+Changer la visibilité de toutes les propriétés de l’__Interface__ pour qu’elles soient toutes publiques.

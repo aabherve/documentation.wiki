@@ -1,0 +1,29 @@
+<<#,>>
+
+[[r2030]]
+R2030
+-----
+
+<<#,>>
+
+[[résumé]]
+Résumé
+++++++
+
+Dans un __PropertyContainer__, le nom de chaque _EnumerationPropertyType_ doit être unique.
+
+<<#,>>
+
+[[détails]]
+Détails
++++++++
+
+Avoir plusieurs éléments portant le même nom peut être déroutant.
+
+<<#,>>
+
+[[conseils]]
+Conseils
+++++++++
+
+Renommez chaque élément ayant un nom dupliqué.

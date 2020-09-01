@@ -1,0 +1,31 @@
+<<#,>>
+
+[[r2010]]
+R2010
+-----
+
+<<#,>>
+
+[[résumé]]
+Résumé
+++++++
+
+Dans un __Dictionary__, le nom de chaque élément doit être unique.
+
+<<#,>>
+
+[[détails]]
+Détails
++++++++
+
+Avoir plusieurs éléments portant le même nom dans un même _Dictionary_ peut être déroutant.
+
+<<#,>>
+
+[[conseils]]
+Conseils
+++++++++
+
+Renommez chaque élément ayant un nom dupliqué, ou déplacez les homonymes dans un autre __Dictionary__.
+
+N’oubliez pas qu’il existe un lien _<<homonym>>_ à mettre entre des __Terms__.

@@ -1,0 +1,29 @@
+<<#,>>
+
+[[r2160]]
+R2160
+-----
+
+<<#,>>
+
+[[résumé]]
+Résumé
+++++++
+
+Dans un __RequirementContainer__, le nom de chaque élément doit être unique.
+
+<<#,>>
+
+[[détails]]
+Détails
++++++++
+
+Avoir plusieurs éléments portant les mêmes noms peut être déroutant.
+
+<<#,>>
+
+[[conseils]]
+Conseils
+++++++++
+
+Renommez chaque élément ayant un nom dupliqué.

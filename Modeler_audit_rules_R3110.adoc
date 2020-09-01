@@ -1,0 +1,29 @@
+<<#,>>
+
+[[r3110]]
+R3110
+-----
+
+<<#,>>
+
+[[résumé]]
+Résumé
+++++++
+
+Un _SequenceFlow_ ne peut pas cibler un __StartEvent__, ni avoir pour source un __EndEvent__.
+
+<<#,>>
+
+[[détails]]
+Détails
++++++++
+
+Un _StartEvent_ démarre une séquence et ne peut pas avoir de liens entrants. Réciproquement, un _EndEvent_ termine une séquence et ne peut pas avoir de liens sortants.
+
+<<#,>>
+
+[[tips]]
+Tips
+++++
+
+Si vous avez des liens arrivants sur un _StartEvent_ ou sortants d’un __EndEvent__, vous devez les supprimer.

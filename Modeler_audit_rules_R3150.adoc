@@ -1,0 +1,29 @@
+<<#,>>
+
+[[r3150]]
+R3150
+-----
+
+<<#,>>
+
+[[résumé]]
+Résumé
+++++++
+
+Un _MessageFlow_ ne peut pas lier deux éléments du même __Process__.
+
+<<#,>>
+
+[[détails]]
+Détails
++++++++
+
+Les _MessageFlows_ sont des moyens de communication entre deux processus indépendants, ils ne doivent pas servir à communiquer au sein d’un même processus.
+
+<<#,>>
+
+[[conseils]]
+Conseils
+++++++++
+
+Si vous avez des _MessageFlows_ qui ont leur source et leur cible dans le même __Process__, vous devriez les supprimer et utiliser des _SequenceFlows_ pour exprimer votre besoin.

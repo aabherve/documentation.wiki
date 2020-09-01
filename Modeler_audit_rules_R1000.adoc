@@ -1,0 +1,32 @@
+<<#,>>
+
+[[r1000]]
+R1000
+-----
+
+<<#,>>
+
+[[résumé]]
+Résumé
+++++++
+
+Une _Abstraction_ doit relier deux éléments différents. Un élément ne peut pas s’abstraire lui même.
+
+<<#,>>
+
+[[détails]]
+Détails
++++++++
+
+Une _Abstraction_ devrait toujours relier deux éléments différents. Cela signifie qu’un élément ne peut pas être sa propre abstraction ; il ne peut pas s’abstraire lui-même, cela n’aurait aucun sens.
+
+<<#,>>
+
+[[conseils]]
+Conseils
+++++++++
+
+Les solutions possibles pour ce problème sont :
+
+* Changez l’une des extrémités de l’__Abstraction__ pour l’attacher à un autre élément.
+* Supprimez l’__Abstraction__ erronée__.__

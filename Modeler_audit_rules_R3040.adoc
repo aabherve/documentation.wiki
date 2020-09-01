@@ -1,0 +1,29 @@
+<<#,>>
+
+[[r3040]]
+R3040
+-----
+
+<<#,>>
+
+[[résumé]]
+Résumé
+++++++
+
+Une _Dependency_ de type _<<implement>>_ doit partir d'un _Process_ ou d'une _Class_ et cibler une __BusinessRule__.
+
+<<#,>>
+
+[[détails]]
+Détails
++++++++
+
+Une _Dependency_ de type _<<implement>>_ sert à définir un lien entre _Process_ ou une _Class_ décrivant une _BusinessRule_ et la _BusinessRule_ elle-même.
+
+<<#,>>
+
+[[conseils]]
+Conseils
+++++++++
+
+Si vous avez une _Dependency_ de type _<<implement>>_ qui lie autre chose qu’un _Process_ ou une _Class_ à une __BusinessRule__, vous devriez la supprimer.

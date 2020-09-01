@@ -1,0 +1,29 @@
+<<#,>>
+
+[[r2200]]
+R2200
+-----
+
+<<#,>>
+
+[[résumé]]
+Résumé
+++++++
+
+Un _NameSpace_ ne devrait pas à la fois dériver et importer un autre __NameSpace__.
+
+<<#,>>
+
+[[détails]]
+Détails
++++++++
+
+Lorsqu’un _NameSpace_ dérive d’un autre __NameSpace__, tout son contenu est accessible, il n’y a donc aucun intérêt à l’importer en plus.
+
+<<#,>>
+
+[[conseils]]
+Conseils
+++++++++
+
+Vous pouvez supprimer le lien d’import.

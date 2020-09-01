@@ -1,0 +1,31 @@
+<<#,>>
+
+[[r1160]]
+R1160
+-----
+
+<<#,>>
+
+[[résumé]]
+Résumé
+++++++
+
+Un _Pin_ cible ne peut être contenu que par une _CallOperationAction_ ou un __SendSignalAction__.
+
+<<#,>>
+
+[[détails]]
+Détails
++++++++
+
+Le _Pin_ cible est un _InputPin_ qui représente l’objet cible vers lequel la requête ou le signal est envoyé. Il ne peut être contenu que par une _CallOperationAction_ ou un __SendSignalAction__.
+
+<<#,>>
+
+[[conseils]]
+Conseils
+++++++++
+
+Cette règle est déclenchée lorsque la propriété « _Self_ » sur un _Pin_ est validée alors que son propriétaire n’est ni une _CallOperationAction_ ni un __SendSignalAction__.
+
+Cette propriété est modifiable dans la vue « Elément » lorsque le _Pin_ est sélectionné.

@@ -1,0 +1,29 @@
+<<#,>>
+
+[[r2180]]
+R2180
+-----
+
+<<#,>>
+
+[[résumé]]
+Résumé
+++++++
+
+Il ne peut y avoir de cycle d’héritage entre __NameSpaces__.
+
+<<#,>>
+
+[[détails]]
+Détails
++++++++
+
+Si deux _NameSpaces_ héritent chacun l’un de l’autre, il y a un cycle d’héritage. Ce type de cycle est une erreur de conception et est interdit.
+
+<<#,>>
+
+[[conseils]]
+Conseils
+++++++++
+
+Supprimez un des liens, ou changez sa source ou sa destination afin de rompre le cycle.

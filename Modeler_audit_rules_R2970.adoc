@@ -1,0 +1,29 @@
+<<#,>>
+
+[[r2970]]
+R2970
+-----
+
+<<#,>>
+
+[[résumé]]
+Résumé
+++++++
+
+Une _Dependency_ de type _«assign»_ doit être depuis un __Actor__, un _Package_ ou un _Process_ vers un __Goal__.
+
+<<#,>>
+
+[[détails]]
+Détails
++++++++
+
+Une _Dependency_ de type _<<assigned>>_ exprime l’assignation d’un _Goal_ à un propriétaire. Celui-ci doit être un __Actor__, un _Package_ (unité d’organisation) ou un __Process__.
+
+<<#,>>
+
+[[conseils]]
+Conseils
+++++++++
+
+Si vous avez assigné un _Goal_ à un élément autre qu’un __Actor__, un _Package_ ou un __Process__, vous devriez supprimer votre __Dependency <<assigned>>__.

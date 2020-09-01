@@ -1,0 +1,29 @@
+<<#,>>
+
+[[r2950]]
+R2950
+-----
+
+<<#,>>
+
+[[résumé]]
+Résumé
+++++++
+
+Toutes les _Transitions_ sortant d’un nœud de séparation doivent aller vers des _Regions_ différentes.
+
+<<#,>>
+
+[[détails]]
+Détails
++++++++
+
+Les _Regions_ d’un _State_ orthogonal étant concurrentes, chaque _Transition_ sortant d’un nœud de séparation devrait arriver dans une _Region_ différente.
+
+<<#,>>
+
+[[conseils]]
+Conseils
+++++++++
+
+Si vous avez plusieurs _Transitions_ arrivant sur une même __Region__, supprimez l’une des _Transitions_ ou déplacez les _States_ ciblés dans une autre __Region__.

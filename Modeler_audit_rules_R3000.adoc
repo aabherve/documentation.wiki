@@ -1,0 +1,31 @@
+<<#,>>
+
+[[r3000]]
+R3000
+-----
+
+<<#,>>
+
+[[résumé]]
+Résumé
+++++++
+
+Les _Dependencies_ de type _<<+influence>>_ et _<<-influence>>_ doivent relier deux __Goals__.
+
+<<#,>>
+
+[[détails]]
+Détails
++++++++
+
+Une _Dependency_ de type _<<+influence>>_ illustre que l’accomplissement d’un _Goal_ contribue à l’accomplissement de l’autre.
+
+Une _Dependency_ de type _<<-influence>>_ indique que l’accomplissement d’un _Goal_ empêche/nuit à l’accomplissement de l’autre __Goal__.
+
+<<#,>>
+
+[[conseils]]
+Conseils
+++++++++
+
+Si vous avez une _Dependency_ de type influence reliant des éléments autres que des __Goals__, vous devriez la supprimer.

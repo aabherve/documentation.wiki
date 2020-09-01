@@ -1,0 +1,30 @@
+<<#,>>
+
+[[r2500]]
+R2500
+-----
+
+<<#,>>
+
+[[résumé]]
+Résumé
+++++++
+
+Un _Parameter_ de type ‘out’ ne peut pas avoir de valeur par défaut.
+
+<<#,>>
+
+[[détails]]
+Détails
++++++++
+
+Un paramètre de sortie ne peut pas avoir de valeur par défaut.
+
+<<#,>>
+
+[[conseils]]
+Conseils
+++++++++
+
+* Supprimez la valeur par défaut.
+* Changez le type de paramètre en ‘in’.

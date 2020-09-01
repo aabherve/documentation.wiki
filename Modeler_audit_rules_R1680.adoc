@@ -1,0 +1,33 @@
+<<#,>>
+
+[[r1680]]
+R1680
+-----
+
+<<#,>>
+
+[[résumé]]
+Résumé
+++++++
+
+Le champ ‘Called operation’ doit être défini pour un _Event_ de type __Call__, tandis que le champ ‘Instanciated signal’ doit être vide.
+
+<<#,>>
+
+[[détails]]
+Détails
++++++++
+
+Un _Event_ est la spécification d’une occurrence spécifique à un point donné dans l’espace et dans le temps.
+
+Un _Event_ de type _Call_ est utilisé pour indiquer un appel d’__Operation__, et ne peut donc pas instancier un _Signal_ en même temps.
+
+<<#,>>
+
+[[conseils]]
+Conseils
+++++++++
+
+Ajoutez une _Operation_ dans le champ correspondant si l’__Event__ n’en référence pas déjà une.
+
+Un _Event_ qui référence un _Signal_ devrait être de type _Signal_ plutôt que __Call__.

@@ -1,0 +1,36 @@
+<<#,>>
+
+[[r2960]]
+R2960
+-----
+
+<<#,>>
+
+[[résumé]]
+Résumé
+++++++
+
+Les _Dependency_ de type __<<synonym>>__, __<<antonym>>__, __<<homonym>>__, __<<related>>__, _<<context>>_ et _<<kind-of>>_ n’ont de sens qu’entre deux __Terms__.
+
+<<#,>>
+
+[[détails]]
+Détails
++++++++
+
+Plusieurs _Dependency_ sont utilisées dans un _Dictionary_ pour représenter des relations entre des _Terms:_
+
+* _<<synonym>>_ relie deux _Terms_ qui ont des noms différents mais le même sens
+* _<<antonym>>_ exprime que deux _Terms_ ont des sens opposés
+* _<<homonym>>_ relie deux _Terms_ qu ont le même nom, mais des sens différents
+* _<<related>>_ relie deux _Terms_ ayant une connection sémantique moins precise que _<<Synonym>>_
+* _<<context>>_ spécifie que le sens d’un _Term_ n’est valable que dans le contexte d’un autre _Term_
+* _<<kind-of>>_ indique qu’un _Term_ est une spécialisation ou une precision d’un autre _Term_
+
+<<#,>>
+
+[[conseils]]
+Conseils
+++++++++
+
+Si vous avez l’une de ces relations entre deux éléments qui ne sont pas des __Terms__, vous devriez la supprimer.

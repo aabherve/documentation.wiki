@@ -1,0 +1,29 @@
+<<#,>>
+
+[[r1400]]
+R1400
+-----
+
+<<#,>>
+
+[[résumé]]
+Résumé
+++++++
+
+Un _ActivityParameterNode_ ne peut être contenu que par une __Activity__.
+
+<<#,>>
+
+[[détails]]
+Détails
++++++++
+
+Un _ActivityParameterNode_ ne peut pas être contenu par une __ActivityPartition__, un _StructuredActivityNode_ ou une __Clause__.
+
+<<#,>>
+
+[[conseils]]
+Conseils
+++++++++
+
+Si vous avez une erreur R1400, déplacez le _ActivityParameterNode_ concernée dans une __Activity__.

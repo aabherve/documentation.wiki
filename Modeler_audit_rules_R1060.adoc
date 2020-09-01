@@ -1,0 +1,32 @@
+<<#,>>
+
+[[r1060]]
+R1060
+-----
+
+<<#,>>
+
+[[résumé]]
+Résumé
+++++++
+
+Un _ActivityParameterNode_ ne peut avoir des _ActivityEdge_ sortantes que s’il représente un _BehaviorParameter_ dont le mode de passage est “__in”__ ou “__inout”__.
+
+<<#,>>
+
+[[détails]]
+Détails
++++++++
+
+Un _ActivityParameterNode_ qui a au moins une _ActivityEdge_ sortante doit représenter un _BehaviorParameter_ qui a pour mode de passage “__in”__ ou “__inout”__.
+
+<<#,>>
+
+[[conseils]]
+Conseils
+++++++++
+
+Si vous rencontrez une erreur R1060, vérifiez les points suivants :
+
+* l’__ActivityParameterNode__ en cause représente bien un _BehaviorParameter_
+* le _BehaviorParameter_ représenté a bien “__in”__ ou “__inout”__ comme mode de passage

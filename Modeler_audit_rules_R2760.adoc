@@ -1,0 +1,29 @@
+<<#,>>
+
+[[r2760]]
+R2760
+-----
+
+<<#,>>
+
+[[résumé]]
+Résumé
+++++++
+
+Un ForkPseudoState doit toujours cibler des états, pas des pseudo-états.
+
+<<#,>>
+
+[[détails]]
+Détails
++++++++
+
+Un ForkPseudoState est un nœud de contrôle qui divise un flux en plusieurs flux concurrents vers des états concurrents.
+
+<<#,>>
+
+[[conseils]]
+Conseils
+++++++++
+
+Les transitions qui viennent d’un ForkPseudoState et qui ciblent des pseudo- états doivent être supprimées.

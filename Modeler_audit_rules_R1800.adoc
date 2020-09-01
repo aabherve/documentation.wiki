@@ -1,0 +1,29 @@
+<<#,>>
+
+[[r1800]]
+R1800
+-----
+
+<<#,>>
+
+[[résumé]]
+Résumé
+++++++
+
+Si un _CombinedFragment_ a pour opérateur ‘opt’, ‘loop’, ‘break’ ou ‘neg’, il ne doit avoir qu’un seul __InteractionOperand__.
+
+<<#,>>
+
+[[détails]]
+Détails
++++++++
+
+Les opérateurs ‘opt’, ‘loop’, ‘break’ ou ‘neg’ ne fonctionne qu’avec un seul __InteractionOperand__.
+
+<<#,>>
+
+[[conseils]]
+Conseils
+++++++++
+
+Cette règle indique une inconsistance entre l’opérateur et  le nombre d’__InteractionOperand__ du _CombinedFragment_ incriminé.

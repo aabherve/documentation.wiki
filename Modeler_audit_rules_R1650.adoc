@@ -1,0 +1,29 @@
+<<#,>>
+
+[[r1650]]
+R1650
+-----
+
+<<#,>>
+
+[[résumé]]
+Résumé
+++++++
+
+Une énumération ne peut être abstraite.
+
+<<#,>>
+
+[[détails]]
+Détails
++++++++
+
+Les énumérations sont primitives par définition et sont faites pour être instanciées, elles ne peuvent donc pas être abstraites.
+
+<<#,>>
+
+[[conseils]]
+Conseils
+++++++++
+
+Si vous avez une énumération abstraite, rendez-la concrète.

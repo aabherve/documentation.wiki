@@ -1,0 +1,31 @@
+<<#,>>
+
+[[r1830]]
+R1830
+-----
+
+<<#,>>
+
+[[résumé]]
+Résumé
+++++++
+
+Une _PartDecompoistion_ ne peut pas recevoir de _Messages_ de type ‘create’ ou ‘destroy’.
+
+<<#,>>
+
+[[détails]]
+Détails
++++++++
+
+Une _PartDecomposition_ est la description des interactions internes d’une _Lifeline_ relativement à une __Interaction__.
+
+Une _Lifeline_ a une _Class_ associée par le type de l’__Instance__ que la _Lifeline_ représente. Cette _Class_ peut avoir une structure interne, et la _PartDecomposition_ est une _Interaction_ qui décrit le comportement de cette structure interne relativement à l’__Interaction__ où la décomposition est référencée.
+
+<<#,>>
+
+[[conseils]]
+Conseils
+++++++++
+
+Si vous rencontrez l’erreur R1830, supprimez le ou les Messages incriminés.

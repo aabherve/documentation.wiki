@@ -1,0 +1,34 @@
+<<#,>>
+
+[[r1040]]
+R1040
+-----
+
+<<#,>>
+
+[[résumé]]
+Résumé
+++++++
+
+Un _ActivityParameterNode_ doit représenter un _BehaviorParameter_ contenu par la même __Activity__.
+
+<<#,>>
+
+[[détails]]
+Détails
++++++++
+
+image:images/Modeler_audit_rules_R1040_modeler_fig_1040.gif[image]
+
+Dans cet exemple, l’__ActivityParameterNode__ “nbRecruters” est invalide car il représente un _BehaviorParameter_ qui est contenu par une autre __Activity__.
+
+<<#,>>
+
+[[conseils]]
+Conseils
+++++++++
+
+Si vous rencontrez une erreur R1040, effectuez une des deux opérations suivantes:
+
+* Remplacez le _BehaviorParameter_ représenté par l’__ActivityParameterNode__ par un _BehaviorParameter_ contenu dans la même _Activity_ que l’__ActivityParameterNode__.
+* Déplacez le _BehaviorParameter_ représenté dans la même activité que l’__ActivityParameterNode__*.*

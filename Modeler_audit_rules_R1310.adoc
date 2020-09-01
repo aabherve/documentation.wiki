@@ -1,0 +1,29 @@
+<<#,>>
+
+[[r1310]]
+R1310
+-----
+
+<<#,>>
+
+[[résumé]]
+Résumé
+++++++
+
+Un _ObjectFlow_ avec un poids constant ne peut pas mener à un _ObjectNode_ avec une cardinalité maximum inférieure à ce poids.
+
+<<#,>>
+
+[[détails]]
+Détails
++++++++
+
+Un _ObjectFlow_ avec un poids constant ne peut pas cibler un __ObjectNode__, ni mener à un _ObjectNode_ en aval sans _ControlNode_ intermédiaires, qui ait une cardinalité maximum inférieure à ce poids.
+
+<<#,>>
+
+[[conseils]]
+Conseils
+++++++++
+
+Si vous rencontrez un avertissement R1310, vérifiez les limites supérieures des _ObjectNodes_ en aval de l’__ObjectFlow__ concerné.

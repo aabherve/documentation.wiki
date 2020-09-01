@@ -1,0 +1,30 @@
+<<#,>>
+
+[[r1970]]
+R1970
+-----
+
+<<#,>>
+
+[[résumé]]
+Résumé
+++++++
+
+Un _TemplateParameterSubstitution_ doit référencer un __TemplateParameter__.
+
+<<#,>>
+
+[[détails]]
+Détails
++++++++
+
+Un _TemplateParameterSubstitution_ définit une valeur pour un _TemplateParameter_ particulier, et donc il doit forcément référencer un __TemplateParameter__.
+
+<<#,>>
+
+[[conseils]]
+Conseils
+++++++++
+
+* Référencez un _TemplateParameter_ de la classe template.
+* Supprimez le _TemplateParameterSubstitution_ car celui-ci ne sert à rien.

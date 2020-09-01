@@ -1,0 +1,31 @@
+<<#,>>
+
+[[r2440]]
+R2440
+-----
+
+<<#,>>
+
+[[résumé]]
+Résumé
+++++++
+
+Une _Opération_ ne peut pas appartenir à une __Enumération__.
+
+<<#,>>
+
+[[détails]]
+Détails
++++++++
+
+Une _Enumération_ ne peut contenir que des littéraux.
+
+<<#,>>
+
+[[conseils]]
+Conseils
+++++++++
+
+* Supprimez l’opération ou déplacez-la dans une classe de service.
+* Désactivez cette règle si vous programmez en Java 1.5 ou plus.
+* Le module Java Designer reverse les méthodes des énumérations dans des notes de code spécifiques.

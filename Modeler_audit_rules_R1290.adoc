@@ -1,0 +1,29 @@
+<<#,>>
+
+[[r1290]]
+R1290
+-----
+
+<<#,>>
+
+[[résumé]]
+Résumé
+++++++
+
+Les _ObjectNode_ connectés par un __ObjectFlow__, avec potentiellement des _ControlNode_ les séparant, doivent avoir des types compatibles.
+
+<<#,>>
+
+[[détails]]
+Détails
++++++++
+
+Les _ObjectNode_ connectés par un __ObjectFlow__, avec potentiellement des _ControlNode_ les séparant, doivent avoir des types compatibles. En particulier, les _ObjectNode_ en aval doivent être soit du même type ou d’un super type du type des _ObjectNode_ en amont.
+
+<<#,>>
+
+[[astuces]]
+Astuces
++++++++
+
+Si vous rencontrez un avertissement concernant  la règle R1290 sur un __ObjectFlow__, assurez-vous que tous les _ObjectNode_ en aval sont du même type ou des super types de tous les types des _ObjectNode_ en amont.

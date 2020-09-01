@@ -1,0 +1,29 @@
+<<#,>>
+
+[[r2790]]
+R2790
+-----
+
+<<#,>>
+
+[[résumé]]
+Résumé
+++++++
+
+Une transition entre deux régions du même état est interdite.
+
+<<#,>>
+
+[[détails]]
+Détails
++++++++
+
+Les régions d’un état sont des flux concurrents, il ne peut donc y avoir de transition entre ces régions.
+
+<<#,>>
+
+[[conseils]]
+Conseils
+++++++++
+
+Si vous avez des transitions entre des régions d’un même état, supprimez-les.

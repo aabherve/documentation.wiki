@@ -1,0 +1,29 @@
+<<#,>>
+
+[[r2620]]
+R2620
+-----
+
+<<#,>>
+
+[[résumé]]
+Résumé
+++++++
+
+Un état sous-machine ne doit pas avoir d’état d’entrée ou de sortie.
+
+<<#,>>
+
+[[détails]]
+Détails
++++++++
+
+Les états d’entrée et de sortie peuvent seulement appartenir à un état composite, ils ne doivent donc pas être définis pour un état sous-machine.
+
+<<#,>>
+
+[[conseils]]
+Conseils
+++++++++
+
+Supprimez l’état d’entrée ou de sortie de l’état sous-machine.

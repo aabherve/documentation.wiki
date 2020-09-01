@@ -1,0 +1,29 @@
+<<#,>>
+
+[[r2700]]
+R2700
+-----
+
+<<#,>>
+
+[[résumé]]
+Résumé
+++++++
+
+Un _TemplateBinding_ ne peut substituer un _TemplateParameter_ qu’une seule fois.
+
+<<#,>>
+
+[[détails]]
+Détails
++++++++
+
+Une instanciation de template (__TemplateBinding__) ne doit pas donner plusieurs fois une valeur au même paramètre de template.
+
+<<#,>>
+
+[[conseils]]
+Conseils
+++++++++
+
+Gardez une seule substitution (__TemplateParameterSubstitution__) par __TemplateParameter__.

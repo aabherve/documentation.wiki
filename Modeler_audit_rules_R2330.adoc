@@ -1,0 +1,29 @@
+<<#,>>
+
+[[r2330]]
+R2330
+-----
+
+<<#,>>
+
+[[résumé]]
+Résumé
+++++++
+
+Tous les paramètres d’une opération doivent avoir un nom différent.
+
+<<#,>>
+
+[[détails]]
+Détails
++++++++
+
+Les paramètres sont identifiés de façon unique grâce à leur nom.
+
+<<#,>>
+
+[[conseils]]
+Conseils
+++++++++
+
+Renommez les paramètres en conflit.

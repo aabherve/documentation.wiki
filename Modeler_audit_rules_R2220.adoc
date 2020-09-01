@@ -1,0 +1,30 @@
+<<#,>>
+
+[[r2220]]
+R2220
+-----
+
+<<#,>>
+
+[[résumé]]
+Résumé
+++++++
+
+Un _NameSpace_ feuille ne peut pas être abstrait.
+
+<<#,>>
+
+[[détails]]
+Détails
++++++++
+
+Un _NameSpace_ feuille ne peut plus être dérivé, et donc doit forcément être concret.
+
+<<#,>>
+
+[[conseils]]
+Conseils
+++++++++
+
+* Mettez le NameSpace abstrait en non final.
+* Rendez le NameSpace concret.

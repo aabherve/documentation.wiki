@@ -1,0 +1,33 @@
+<<#,>>
+
+[[r2450]]
+R2450
+-----
+
+<<#,>>
+
+[[résumé]]
+Résumé
+++++++
+
+Un _Package_ ne peut pas avoir de lien d’héritage.
+
+<<#,>>
+
+[[détails]]
+Détails
++++++++
+
+Les _Packages_ ne peuvent pas avoir de lien d’héritage.
+
+Ils peuvent uniquement avoir des liens d’import et des liens de fusion de package (__PackageMerge__).
+
+<<#,>>
+
+[[conseils]]
+Conseils
+++++++++
+
+* Supprimez tout simplement les liens d’héritage.
+* Vous pouvez remplacer les liens d’héritage par des liens d’import.
+* Vous pouvez aussi utiliser des liens de fusion de package (__PackageMerge__) mais leur sémantique est assez complexe, nous vous conseillons de vous documenter avant de les utiliser.

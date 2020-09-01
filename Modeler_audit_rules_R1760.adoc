@@ -1,0 +1,31 @@
+<<#,>>
+
+[[r1760]]
+R1760
+-----
+
+<<#,>>
+
+[[résumé]]
+Résumé
+++++++
+
+Il ne peut y avoir d’incohérence dans les multiplicités d’une __Instance__.
+
+<<#,>>
+
+[[détails]]
+Détails
++++++++
+
+La multiplicité minimum d’une instance doit être strictement inférieure à la multiplicité maximum.
+
+La multiplicité minimum ne doit pas être « * ».
+
+<<#,>>
+
+[[conseils]]
+Conseils
+++++++++
+
+Corrigez les valeurs.

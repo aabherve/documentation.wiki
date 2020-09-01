@@ -1,0 +1,29 @@
+<<#,>>
+
+[[r1300]]
+R1300
+-----
+
+<<#,>>
+
+[[résumé]]
+Résumé
+++++++
+
+Des _ObjectNode_ connectés par des __ObjectFlow__, doivent avoir des cardinalités maximum égales.
+
+<<#,>>
+
+[[détails]]
+Détails
++++++++
+
+Des _ObjectNode_ connectés par un __ObjectFlow__, avec potentiellement des _ControlNode_ intermédiaires, doivent avoir des cardinalités maximum égales.
+
+<<#,>>
+
+[[conseils]]
+Conseils
+++++++++
+
+Si vous avez une erreur R1300, vérifiez que tous les _ObjectNodes_ en amont et en aval de l’__ObjectFlow__ ont bien la même limite supérieur. La cardinalité maximum d’un _ObjectNode_ est modifiable dans la vue « Element » lorsque ledit _ObjectNode_ est sélectionné.

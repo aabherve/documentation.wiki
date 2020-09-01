@@ -1,0 +1,29 @@
+<<#,>>
+
+[[r1530]]
+R1530
+-----
+
+<<#,>>
+
+[[résumé]]
+Résumé
+++++++
+
+Certains éléments devraient avoir un nom.
+
+<<#,>>
+
+[[détails]]
+Détails
++++++++
+
+Les _Associations_ et les _Ports_ devraient avoir un nom.
+
+<<#,>>
+
+[[conseils]]
+Conseils
+++++++++
+
+Si vous avez une _Association_ ou un _Port_ sans nom, vous devriez lui en donner un.

@@ -1,0 +1,29 @@
+<<#,>>
+
+[[r2880]]
+R2880
+-----
+
+<<#,>>
+
+[[résumé]]
+Résumé
+++++++
+
+Il ne peut y avoir de cycles dans le graphe des __relations d'extension__.
+
+<<#,>>
+
+[[détails]]
+Détails
++++++++
+
+Un cycle de _relation d'extension_ est interdit.
+
+<<#,>>
+
+[[conseils]]
+Conseils
+++++++++
+
+Supprimez une des _relations d'extension_ du cycle.
