@@ -5,7 +5,7 @@ Liste des règles d'audit
 ------------------------
 
 * *link:Modeler_audit_rules_R1000[R1000]* : Un Model Element ne peut pas s'abstraire lui-même.
-* *link:Modeler_audit_rules_R1010.asciidoc[R1010]* : Les Partitions racines d'une Activity ne doivent pas avoir de Super-Partition.
+* *link:Modeler_audit_rules_R1010[R1010]* : Les Partitions racines d'une Activity ne doivent pas avoir de Super-Partition.
 * *link:Modeler_audit_rules_R1020.asciidoc[R1020]* : La source et la cible d'un Flow doivent être contenues dans le même Structured Activity Node.
 * *link:Modeler_audit_rules_R1030.asciidoc[R1030]* : La source et la cible d'un Flow doivent appartenir à la même Activity.
 * *link:Modeler_audit_rules_R1040.asciidoc[R1040]* : Un Activity Parameter Node doit être représenté par un Behavior Parameter appartenant à la même Activity.
