@@ -1,0 +1,3 @@
+
+* *<<Index.adoc#,Audite Rules>>*
+* *<<Modeler_audit_rules_R1000.adoc#,R1000>>* : Un Model Element ne peut pas s'abstraire lui-même.
