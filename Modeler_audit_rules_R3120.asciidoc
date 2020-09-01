@@ -55,7 +55,7 @@ Le concepteur de BPMN doit cependant garder à l'esprit que, bien que utile et m
 Goodies:
 
 * les événements de type _Link event_ ont un nom dans Modelio qui peut être affiché dans le diagramme. Afficher le nom facilite grandement l'identification de la paire _LinkThrowEvent/LinkCatchEvent_ à condition que *le même nom soit utilisé* pour les deux nœuds de la paire. Ceci est la pratique recommandée par Modelio.
-* la règle link:Modeler_audit_rules_R3200.asciidoc[R3200] renforce la pratique de nommage recommandée ci-dessus en surveillant les noms dans les paires _LinkThrowEvent/LinkCatchEvent_
+* la règle link:Modeler_audit_rules_R3200[R3200] renforce la pratique de nommage recommandée ci-dessus en surveillant les noms dans les paires _LinkThrowEvent/LinkCatchEvent_
 * la sélection d'un nœud de type _Link event_ dans un diagramme met en évidence (highlighting) les nœuds appairés correspondants.
 
 
