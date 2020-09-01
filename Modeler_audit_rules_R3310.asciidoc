@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r3310]]
 R3310
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 La création de liens de dépendance entre éléments dans un modèle Analyst doit répondre à certains critères concernant l'orientation des liens.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -22,7 +22,7 @@ Les liens de dépendance ne doivent être créés que de l'extérieur du modèle
 
 Exemple, un lien <<trace>> peut être créé depuis un ‘Use Case’ vers un Requirement ou un Goal, mais psa d'un ‘Requirement’ vers un, ce qui n'aurait pas de sens.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

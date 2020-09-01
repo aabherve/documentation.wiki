@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r1820]]
 R1820
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Une _Gate_ ne peut pas couvrir une __Lifeline__.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -20,13 +20,13 @@ Détails
 
 Une _Gate_ ne peut appartenir qu’à une _Interaction_ ou un __InteractionUse__.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils
 ++++++++
 
-<<#,>>
+
 
 [[une-partdecomposition-qui-est-une-spécialisation-de-interactionuse]]
 Une __PartDecomposition__, qui est une spécialisation de __InteractionUse__,

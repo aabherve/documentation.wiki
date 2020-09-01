@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r2140]]
 R2140
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Dans un __PropertyContainer__, le nom de chaque _PropertyType_ doit être unique.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -20,7 +20,7 @@ Détails
 
 Avoir plusieurs éléments portant les mêmes noms peut être déroutant.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

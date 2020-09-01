@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r3230]]
 R3230
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Tous les _SequenceFlows_ sortant d’un _ExclusiveGateway_ doivent avoir une garde, à l’exception du flux par défaut.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -20,7 +20,7 @@ Détails
 
 Un _ExclusiveGateway_ agit comme un ‘OU’ logique, et donc tous les flux sortant doivent avoir une condition, à l’exception du flux par défaut, qui reçoit le jeton lorsque toutes les conditions sont fausses.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

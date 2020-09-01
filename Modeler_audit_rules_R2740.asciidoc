@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r2740]]
 R2740
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Dans un __TemplateBinding__, les _TemplateParameterSubstitution_ doivent correspondre à des _TemplateParameter_ contenus par l’élément cible du __TemplateBinding__.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -20,7 +20,7 @@ Détails
 
 Dans le cas d’un __TemplateBinding__, les substitutions qu’il contient doivent obligatoirement référencer des paramètres de l’élément cible.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

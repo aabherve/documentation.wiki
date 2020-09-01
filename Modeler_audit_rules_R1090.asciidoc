@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r1090]]
 R1090
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Un _Classifier_ représenté par une sous-__ActivityPartition__ doit appartenir ou être au bout d'une association de composition du _Classifier_ représenté par la super __ActivityPartition__.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -28,7 +28,7 @@ image:images/Modeler_audit_rules_R1090_modeler_fig_1090.gif[image]
 * L'__ActivityPartition__ “**Development**” est valide car elle représente le _Classifier_ “**Developer**”, qui est au bout d'une association de composition avec le _Classifier_ “**ITService**”. Notez que tout autre type d'association rendrait la règle invalidée.
 * L'__ActivityPartition__ “**Management**” est invalide car elle représente le _Classifier_ “**RHManager**” qui n'a aucune relation avec le _Classifier_ “**ITService**”.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

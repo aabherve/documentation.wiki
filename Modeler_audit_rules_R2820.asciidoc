@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r2820]]
 R2820
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 La cible d’une transition ne peut pas être un état initial.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -20,7 +20,7 @@ Détails
 
 Un état initial est un état temporaire de départ et ne peut donc pas être ciblé par une transition.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

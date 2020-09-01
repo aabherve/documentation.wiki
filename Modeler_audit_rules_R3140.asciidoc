@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r3140]]
 R3140
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Les flux sortant d’un _EventBasedGateway_ ou d’un _ParallelGateway_ ne doivent pas avoir de garde.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -22,7 +22,7 @@ Les _ParallelGateway_ fonctionnent comme des ET logiques, et toutes les directio
 
 Dans le cas des __EventBasedGateway__, tous les flux sortant mènent à des nœuds de type Event, et ce sont ces nœuds qui conditionnent la suite de la séquence en fonction duquel reçoit un message en premier.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

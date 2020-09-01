@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r2560]]
 R2560
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Un _Port_ de type behavior doit fournir au moins une __Interface__.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -20,7 +20,7 @@ Détails
 
 Un _Port_ de type behavior doit fournir au moins une __Interface__.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

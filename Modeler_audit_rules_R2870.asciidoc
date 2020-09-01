@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r2870]]
 R2870
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Il ne peut y avoir de cycles dans le graphe de __relations d'extension__.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -20,7 +20,7 @@ Détails
 
 Un cycle de _relation d'extension_ est interdit.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

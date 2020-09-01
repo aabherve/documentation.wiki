@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r2230]]
 R2230
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Un _NameSpace_ racine ne peut pas hériter d’un autre __NameSpace__.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -20,7 +20,7 @@ Détails
 
 Par définition, le _NameSpace_ racine est le _NameSpace_ de plus haut niveau, il ne peut donc pas hériter d’un autre __NameSpace__.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

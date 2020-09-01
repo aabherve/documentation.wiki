@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r3260]]
 R3260
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Le modèle ne doit pas comporter d'éléments manquants.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -22,7 +22,7 @@ Les éléments manquants sont des éléments qui sont référencés dans le proj
 
 Lorsque la cause de l'apparition des éléments manquants est résolue (connexion réseau rétablie, module manquant installé), la référenceaux éléments manquants est réparée automatiquement. Il ne devrait donc pas y avoir d'élément manquant dans un modèle opérationnel et correctement configuré (modules valides, connexion réseau, etc.) La règle R3260 agit comme un signal d'alarme pour vous inviter à réparer votre projet.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

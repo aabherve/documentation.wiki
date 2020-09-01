@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r2590]]
 R2590
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Une région ne peut pas avoir plus d’un état initial.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -20,7 +20,7 @@ Détails
 
 Un état initial représente l’état temporaire par défaut d’un objet lorsqu’il est créé. Quand une transition cible un état, elle cible implicitement l’état initial. Il ne peut donc y avoir plus d’un état initial.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

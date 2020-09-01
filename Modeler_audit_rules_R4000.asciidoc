@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r4000]]
 R4000
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Les relations doivent respecter la norme ArchiMate.
 
-<<#,>>
+
 
 [[détails]]
 Détails

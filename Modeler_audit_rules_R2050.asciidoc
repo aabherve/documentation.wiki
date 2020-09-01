@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r2050]]
 R2050
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Certains éléments ne peuvent pas être anonymes.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -106,7 +106,7 @@ Les éléments des méta-classes suivantes doivent toujours avoir un nom:
 
         UseCaseDiagram
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

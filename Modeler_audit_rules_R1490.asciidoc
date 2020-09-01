@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r1490]]
 R1490
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Dans une instance, le type d’un attribut instancié doit faire parti de la classe instanciée ou d’une des ses classes parentes.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -23,7 +23,7 @@ L’__Attribut__ décrit par un _AttributeLink_ doit appartenir :
 * Soit  au _Classifier_ instanciée par _l’Instance_ de l’__attribut__.
 * Soit à un _Classifier_ parent du _Classifier_ instanciée.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

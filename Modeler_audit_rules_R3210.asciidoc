@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r3210]]
 R3210
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 La propriété défaut d’un _SequenceFlow_ doit référencer sa source.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -20,7 +20,7 @@ Détails
 
 Le _SequenceFlow_ par défaut est le flux qui recevra le jeton quand aucune des gardes sur les autres flux sortants du nœud de contrôle n’est évaluée à ‘vrai’, c’est pourquoi il doit référencer le nœud de contrôle.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

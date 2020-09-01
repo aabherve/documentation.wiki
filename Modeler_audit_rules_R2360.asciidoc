@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r2360]]
 R2360
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 La visibilité d’une _Opération_ ne peut pas être plus grande que celle de l’__Opération__ qu’elle redéfinit.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -20,7 +20,7 @@ Détails
 
 Par exemple, si une _Opération_ protégée est redéfinie, l’__Opération__ la redéfinissant ne peut être publique (elle pourrait être privée par contre).
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

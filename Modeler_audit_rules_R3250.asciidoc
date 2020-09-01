@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r3250]]
 R3250
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Les _Process_ et _SubProcess_ doivent avoir au moins un _StartEvent_ et un __EndEvent__.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -20,7 +20,7 @@ Détails
 
 Les _Process_ et les _SubProcess_ représentent des processus indépendants, et un processus est représenté par une et une seule séquence qui démarre avec un _StartEvent_ et finit par un __EndEvent__.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

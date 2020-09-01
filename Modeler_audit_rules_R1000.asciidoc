@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r1000]]
 R1000
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Une _Abstraction_ doit relier deux éléments différents. Un élément ne peut pas s’abstraire lui même.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -20,7 +20,7 @@ Détails
 
 Une _Abstraction_ devrait toujours relier deux éléments différents. Cela signifie qu’un élément ne peut pas être sa propre abstraction ; il ne peut pas s’abstraire lui-même, cela n’aurait aucun sens.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

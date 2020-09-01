@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r2900]]
 R2900
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Une _relation d'extension_ doit référencer au moins un __Extension Point__.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -20,7 +20,7 @@ Détails
 
 Un _Extension Point_ est une fonctionnalité des _Use Cases_ qui identifie un certain point à partir duquel le comportement d’un _Use Case_ peut être étendu par des éléments d’un autre __Use Case__. Une _relation d'extension_ devrait donc toujours référencer au moins un _Extension Point_ du _Use Case_ étendu.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

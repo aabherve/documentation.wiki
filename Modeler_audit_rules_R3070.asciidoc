@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r3070]]
 R3070
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Une _Dependency_ de type _<<derive>>_ doit partir d'un _UseCase_ ou d'un _Requirement_ et cibler un __Requirement__.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -22,7 +22,7 @@ Une _Dependency_ de type _<<derive>>_ lie un _Requirement_ dérivé à un _Requi
 
 différents niveaux de dérivation d’un __Requirement__. Il y a souvent une correspondance directe entre les _Requirements_ dérivés et les niveaux hiérarchiques d’un système.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

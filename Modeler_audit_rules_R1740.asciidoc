@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r1740]]
 R1740
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Un _InformationFlow_ doit porter de l’information.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -20,7 +20,7 @@ Détails
 
 Les _InformationFlow_ ont pour but de porter de l’information.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

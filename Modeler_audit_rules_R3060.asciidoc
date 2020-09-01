@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r3060]]
 R3060
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Une _Dependency_ de type _<<satisfy>>_ ou _<<verify>>_ doit partir d'un _ModelElement_ et cibler un __Requirement__.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -22,7 +22,7 @@ Une _Dependency_ de type _<<satisfy>>_ décrit comment un modèle d’analyse ou
 
 Une _Dependency_ de type _<<verify>>_ définit comment un cas de test sert à vérifier un __Requirement__. Un cas de test est utilisé en tant que mécanisme général pour représenter les méthodes de vérification standard pour l’inspection, l’analyse, la démonstration ou les tests.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

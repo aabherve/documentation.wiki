@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r3320]]
 R3320
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Un _MessageFlow_ devrait partir d'un _SendTask/ThrowEvent/ExternalParticipant_ et arriver sur un __ReceiveTask/CatchEvent/ExternalParticipant__.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -28,7 +28,7 @@ La bonne pratique pour représenter des messages entre processus consiste a :
 
 Les participants “externes” représentant des processus sans détails internes sont autorisés à la fois en tant que source et cible des __MessageFlows__.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils
@@ -36,13 +36,13 @@ Conseils
 
 Si vous avez des _MessageFlows_ reliant d'autres types d'éléments, vous devriez changer leurs origines/destinations.
 
-<<#,>>
+
 
 [[exemple]]
 Exemple
 +++++++
 
-<<#,>>
+
 
 [[diagramme-de-collaboration-initial]]
 Diagramme de collaboration initial
@@ -51,7 +51,7 @@ Dans le diagramme de collaboration suivant, les 3 _MessageFlow_s M1, M2 et M3 en
 
 image:images/Modeler_audit_rules_R3320_Collaboration1.png[1]
 
-<<#,>>
+
 
 [[diagramme-de-processus-initial-de-process-a]]
 Diagramme de processus initial de *Process A*
@@ -64,7 +64,7 @@ Dans cet exemple, la règle R3320 signalera les _MessageFlows_ M1 et M3 mais ne 
 
 Pour M1 et M3, qui partent du Participant “Process A” et de la _Task_ “task”, la règle recommandera de corriger le modèle.
 
-<<#,>>
+
 
 [[corrections-pour-m1-et-m3]]
 Corrections pour M1 et M3
@@ -72,14 +72,14 @@ Corrections pour M1 et M3
 
 La correction consiste à insérer des Throw/Catch Events dans les processus “Process A” et “Process B” et les utiliser comme source/cible pour M1 et M3 :
 
-<<#,>>
+
 
 [[diagramme-de-processus-de-process-a-corrigé]]
 Diagramme de processus de *Process A* corrigé
 
 image:images/Modeler_audit_rules_R3320_ProcessA2.png[4]
 
-<<#,>>
+
 
 [[diagramme-de-collaboration-corrigé]]
 Diagramme de collaboration corrigé

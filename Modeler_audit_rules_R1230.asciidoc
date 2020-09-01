@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r1230]]
 R1230
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Un _InitialNode_ ne peut avoir que des _ControlFlow_ comme flux sortants.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -20,7 +20,7 @@ Détails
 
 Un _InitialNode_ est le point de départ d’une activité et un jeton de contrôle est placé sur ce nœud lorsque l’activité démarre.
 
-<<#,>>
+
 
 [[astuces]]
 Astuces

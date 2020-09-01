@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r1700]]
 R1700
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Le champ ‘Instantiated signal’ d'un _Event_ de type _Signal_ doit être défini, tandis que les champs ‘Called operation’ et ‘Expression’ doivent être vides.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -22,7 +22,7 @@ Un _Event_ est la spécification d’une occurrence spécifique à un point donn
 
 Un _Event_ de type _Signal_ est utilisé pour indiquer une instanciation de __Signal__, et ne peut donc pas appeler d’__Operation__ en même temps.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r1980]]
 R1980
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Le nom d’un _Attribut_ ou d’un _AssociationEnd_ doit être unique dans le __Classifier__.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -20,7 +20,7 @@ Détails
 
 Les _Attribute_ et les _AssociationEnd_ d’un _Classifier_ représente des variables identifiables par leur nom. Ils doivent donc impérativement avoir un nom unique au sein du __Classifier__.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r3220]]
 R3220
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Un _SequenceFlow_ sortant d’un _EventBasedGateway_ doit cibler un __IntermediaryCatchEvent__.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -20,7 +20,7 @@ Détails
 
 Les _SequenceFlows_ sortant d’un _EventBasedGateway_ sont considérés comme des évènements et ne peuvent être attrapés que par des __IntermediaryCatchEvent__.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

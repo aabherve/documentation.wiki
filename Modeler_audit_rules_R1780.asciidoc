@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r1780]]
 R1780
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Le nom d’une _Instance_ doit être unique dans son __NameSpace__.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -20,7 +20,7 @@ Détails
 
 Les _Instances_ sont des objets uniques dans leur _NameSpace_ et donc leur nom doit être unique également.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r2540]]
 R2540
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Les interfaces fournies par un port doivent être implémentées par le _Classifier_ qui type le port.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -20,7 +20,7 @@ Détails
 
 Un _Port_ ne peut fournir que les interfaces auxquelles il a accès. Ces interfaces sont les interfaces implémentées par le _Classifier_ qui type le __Port__.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

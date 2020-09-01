@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r2980]]
 R2980
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Une _Dependency_ de type _<<measure>>_ doit partir d’un _ModelElement_ vers un __Goal__.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -20,7 +20,7 @@ Détails
 
 Une _Dependency_ de type _<<measure>>_ indique qu’un élément sert à mesurer l’accomplissement d’un __Goal__.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

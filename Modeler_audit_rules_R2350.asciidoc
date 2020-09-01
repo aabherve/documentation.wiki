@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r2350]]
 R2350
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Une _Operation_ privée ne peut pas être redéfinie.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -20,7 +20,7 @@ Détails
 
 Seules les _Operations_ visibles peuvent être redéfinies. Les opérations visibles sont les opérations publiques et protégées héritées d’une _Interface_ ou d’un _Classifier_ parent.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

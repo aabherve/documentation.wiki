@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r2520]]
 R2520
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Si un _Port_ a une délégation vers une part, il doit fournir au moins une __Interface__.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -22,7 +22,7 @@ Une délégation est un type de _Connector_ d’un _Port_ vers une part de la _C
 
 Le _Port_ doit alors fournir une _Interface_ par l’intermédiaire d’une _ProvidedInterface_ pour avoir quelque chose à déléguer.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

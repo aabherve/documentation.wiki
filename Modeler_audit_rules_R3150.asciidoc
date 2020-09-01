@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r3150]]
 R3150
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Un _MessageFlow_ ne peut pas lier deux éléments du même __Process__.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -20,7 +20,7 @@ Détails
 
 Les _MessageFlows_ sont des moyens de communication entre deux processus indépendants, ils ne doivent pas servir à communiquer au sein d’un même processus.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

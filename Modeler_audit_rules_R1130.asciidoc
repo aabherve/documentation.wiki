@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r1130]]
 R1130
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Le type et la multiplicité maximale d’un _Pin_ doivent correspondre au _Parameter_ correspondent de l’__Operation__.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -28,7 +28,7 @@ image:images/Modeler_audit_rules_R1130_image001.png[image]
 
 La _CallOperationAction_ “createProject” est invalide car le type du _Pin_ “projectId” ne correspond pas au type du _Parameter_ correspondant de l’__Operation__.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

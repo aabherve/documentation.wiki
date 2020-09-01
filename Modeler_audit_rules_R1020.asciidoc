@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r1020]]
 R1020
 -----
 
-<<#,>>
+
 
 [[summary]]
 Summary
@@ -12,7 +12,7 @@ Summary
 
 Flows cannot directly cross the boundaries of a Structured Activity Node.
 
-<<#,>>
+
 
 [[details]]
 Details
@@ -32,7 +32,7 @@ image:images/Modeler_audit_rules_R1020_modeler_fig_200.gif[image]
 
 *green = correct flows via pins,* *red = incorrect flow crossing structured node boundaries*
 
-<<#,>>
+
 
 [[tips]]
 Tips

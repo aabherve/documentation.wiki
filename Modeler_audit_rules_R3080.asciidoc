@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r3080]]
 R3080
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Tous les _Flow Nodes_ doivent faire partie d’une séquence commençant par un _Start Event_ et finissant par un __End Event__.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -20,7 +20,7 @@ Détails
 
 Un processus BPMN est représenté par une séquence de __Flow Nodes__. Une Séquence doit toujours démarrer avec un _Start Event_ et finir par un __End Event__.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

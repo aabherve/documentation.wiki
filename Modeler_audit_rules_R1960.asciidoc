@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r1960]]
 R1960
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Un _Message_ doit avoir le même nom que l’__Operation__ qu’il invoque.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -22,7 +22,7 @@ Spécification UML 2.3:
 
 Le nom de l’élément référencé par la signature d’un _Message_ doit être le même que celui du __Message__.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

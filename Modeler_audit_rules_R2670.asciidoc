@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r2670]]
 R2670
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Une machine à états protocolaire ne peut pas avoir d’états historiques.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -20,7 +20,7 @@ Détails
 
 Une machine à états protocolaire spécifie quelles opérations du classifier peuvent être appelées dans chaque état, et sous quelles conditions, spécifiant la séquence d’appel autorisée des opérations du classifier. Il ne doit donc pas y avoir d’états historiques définis.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

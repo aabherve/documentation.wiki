@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r2770]]
 R2770
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Les transitions entrantes d’un _JoinPseudoState_ ne peuvent venir que de __States__, pas de __PseudoStates__.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -20,7 +20,7 @@ Détails
 
 Un _JoinPseudoState_ est un nœud de contrôle qui regroupe plusieurs flux venant d’états concurrents en un seul flux.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

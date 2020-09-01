@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r3120]]
 R3120
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Un _LinkThrowEvent_ doit toujours être relié à un __LinkCatchEvent__.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -26,7 +26,7 @@ Pour que cette construction fonctionne et ait un sens, il est indispensable qu'u
 
 De manière symétrique, la règle signale également les événements _LinkCatchEvent_ qui ne sont pas associés à au moins un __LinkThrowEvent__.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils
@@ -37,7 +37,7 @@ La correction à apporter est assez simple:
 * soit associer le _Link event_ solitaire à un autre __Link event__, le cas échéant en créant cet autre événement.
 * soit supprimer l'événement solitaire qui viole la règle dés lors que cet événement n'est plus utile et ne joue plus aucun role dans le processus.
 
-<<#,>>
+
 
 [[a-propos-des-événements-de-lien]]
 A propos des événements de lien:
@@ -49,7 +49,7 @@ Les événements _Link event_ sont utiles lorsque:
 
 Le concepteur de BPMN doit cependant garder à l'esprit que, bien que utile et même parfois inévitable, l'utilisation d'une paire _LinkThrowEvent/LinkCatchEvent_ crée defacto une rupture dans le flux du processus. Il faut donc limiter l'utilisation de cette technique aux cas où les bénéfices l'emportent sur cet inconvénient.
 
-<<#,>>
+
 
 [[goodies]]
 Goodies:
@@ -58,7 +58,7 @@ Goodies:
 * la règle <<Modeler_audit_rules_R3200.asciidoc#,R3200>> renforce la pratique de nommage recommandée ci-dessus en surveillant les noms dans les paires _LinkThrowEvent/LinkCatchEvent_
 * la sélection d'un nœud de type _Link event_ dans un diagramme met en évidence (highlighting) les nœuds appairés correspondants.
 
-<<#,>>
+
 
 [[a-propos-de-la-règle]]
 A propos de la règle:

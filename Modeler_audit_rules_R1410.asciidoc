@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r1410]]
 R1410
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -14,7 +14,7 @@ Seule une _AssociationEnd_ d’une _Association_ doit être de type agrégation 
 
 composition.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -22,7 +22,7 @@ Détails
 
 L’agrégation et la composition représentent une responsabilité de l’élément portant _l’AssociationEnd_ vers l’élément ciblé. Cette responsabilité ne peut exister dans les deux sens.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

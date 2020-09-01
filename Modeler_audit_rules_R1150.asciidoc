@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r1150]]
 R1150
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 La _CallOperationAction_ ou le _SendSignalAction_ ne doit avoir au plus qu’un seul _Pin_ cible.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -20,7 +20,7 @@ Détails
 
 Le _Pin_ cible est un _InputPin_ qui représente l’objet cible vers lequel la requête ou le signal est envoyé. Il ne peut y avoir au plus qu’un _Pin_ cible pour une _CallOperationAction_ ou un _SendSignalAction._
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

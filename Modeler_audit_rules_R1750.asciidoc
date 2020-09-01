@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r1750]]
 R1750
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Un _AttributeLink_ doit avoir un nom unique dans son __Instance__.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -20,7 +20,7 @@ Détails
 
 Un _AttributeLink_ correspond à la valeur d’un __Attribute__, et doit avoir le même nom que l’attribut qu’il instancie. Ce nom doit être unique dans le _Classifier_ instancié aussi bien que dans __l’Instance__.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

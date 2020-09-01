@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r1790]]
 R1790
 -----
 
-<<#,>>
+
 
 [[résume]]
 Résume
@@ -12,7 +12,7 @@ Résume
 
 Une _instance_ doit avoir un nom, ou bien son type doit être défini.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -22,7 +22,7 @@ Les _Instances_ sans nom ni type ne sont pas distinguables les unes des autres.
 
 Quand une instance spécifie l’élément qu’elle instancie, le nom devient optionnel.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

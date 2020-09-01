@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r1810]]
 R1810
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Une _Gate_ (réelle) sur un _InteractionUse_ doit référencer une _Gate_ (formelle) de l'__Interaction__ référencée.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -22,7 +22,7 @@ Les _Messages_ menant à ou arrivant sur une _Gate_ réelle d’un _InteractionU
 
 Pour cela une _Gate_ réelle sur un _InteractionUse_ doit toujours référencer une _Gate_ formelle de _Interaction_ référencée.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r1970]]
 R1970
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Un _TemplateParameterSubstitution_ doit référencer un __TemplateParameter__.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -20,7 +20,7 @@ Détails
 
 Un _TemplateParameterSubstitution_ définit une valeur pour un _TemplateParameter_ particulier, et donc il doit forcément référencer un __TemplateParameter__.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

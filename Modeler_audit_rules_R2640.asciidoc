@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r2640]]
 R2640
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Le contexte d’une machine à états ne peut pas être une interface, sauf pour les machines à état de protocole.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -22,7 +22,7 @@ Une machine à états définit le comportement de l’instanciation d’un class
 
 Une Interface peut toutefois posséder une seule machine à états de protocole, qui spécifie le séquencement des événements et les pré/post conditions pour les Opérations décrites par l’interface.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

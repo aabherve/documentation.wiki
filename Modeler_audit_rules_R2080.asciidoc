@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r2080]]
 R2080
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Dans un __PropertySet__, le nom de chaque _Property_ doit être unique.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -20,7 +20,7 @@ Détails
 
 Avoir plusieurs éléments portant le même nom peut être déroutant.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r3010]]
 R3010
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Une _Dependency_ de type _<<refers>>_ doit relier une _BusinessRule_ et un __Term__.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -20,7 +20,7 @@ Détails
 
 Une _Dependency_ de type _<<refers>>_ indique que la sémantique d’une _BusinessRule_ se réfère au _Term_ lié.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

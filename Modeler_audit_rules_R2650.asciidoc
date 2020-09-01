@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r2640]]
 R2640
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Le contexte d’une machine à états doit être un __Classifier__.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -20,7 +20,7 @@ Détails
 
 Une machine à états de protocole définit quelles opérations peuvent être appelées sur un __Classifier__, dans quel état et sous quelles conditions.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

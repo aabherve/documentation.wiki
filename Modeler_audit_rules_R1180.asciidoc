@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r1180]]
 R1180
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Un _ControlFlow_ ne peut pas avoir d’__ObjectNode__ à ses extrémités.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -22,7 +22,7 @@ Tous les flux entrants et sortants d’un _ObjectNode_ doivent être des __Objec
 
 Néanmoins, un _ObjectNode_ peut être spécifié comme « étant de type “__control__” », dans ce cas, il peut avoir des flux entrants et sortants de type __ControlFlow__.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

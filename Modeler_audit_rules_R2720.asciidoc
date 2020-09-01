@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r2720]]
 R2720
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Un _TemplateBinding_ doit être entre deux éléments de même méta-classe ou bien entre une _Class_ et un __DataType__.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -22,7 +22,7 @@ Lorsque vous instanciez des templates, vous devez relier des éléments avec les
 
 Vous ne pouvez pas demander à un _Package_ d’instancier une _Class_ template.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

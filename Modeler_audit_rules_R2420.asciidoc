@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r2420]]
 R2420
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Une _Opération_ doit avoir la même signature que l’opération qu’elle redéfinit.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -20,7 +20,7 @@ Détails
 
 Par définition, la redéfinition d’opération sert à réécrire une opération ayant la même signature, il n’est donc pas possible de redéfinir une opération avec une signature différente.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

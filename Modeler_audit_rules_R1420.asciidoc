@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r1420]]
 R1420
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Il ne peut y avoir que des associations binaires entre des acteurs et des cas d’utilisation.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -22,7 +22,7 @@ Les diagrammes de cas d’utilisation utilisent seulement des associations binai
 
 associations sont utilisées.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

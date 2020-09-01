@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r2400]]
 R2400
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Un destructeur ne peut pas avoir de paramètres.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -20,7 +20,7 @@ Détails
 
 Un destructeur est une méthode qui détruit un classifier, et n’a pas besoin de paramètres.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

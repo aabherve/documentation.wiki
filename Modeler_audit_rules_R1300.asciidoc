@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r1300]]
 R1300
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Des _ObjectNode_ connectés par des __ObjectFlow__, doivent avoir des cardinalités maximum égales.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -20,7 +20,7 @@ Détails
 
 Des _ObjectNode_ connectés par un __ObjectFlow__, avec potentiellement des _ControlNode_ intermédiaires, doivent avoir des cardinalités maximum égales.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r2630]]
 R2630
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Une région ne peut avoir plus d’un état de type ShallowHistory.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -20,7 +20,7 @@ Détails
 
 Un état de type historique représente le dernier état dans lequel l’objet se trouvait avant que la transition quitte cet état. Quand une transition retourne vers cet état, l’objet retrouve l’état défini par l’état historique. Il ne peut donc y avoir plus d’un état de ce type.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

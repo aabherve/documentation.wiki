@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r2250]]
 R2250
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Toutes les _Opérations_ d’un _Classifier_ doivent avoir une signature différente des opérations publiques et protégées héritées, sauf dans le cas des constructeurs, destructeurs et des opérations redéfinies.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -20,7 +20,7 @@ Détails
 
 Une _Opération_ est identifiée grâce à sa signature, elle doit donc être unique au sein des méthodes héritées par un __Classifier__. Les opérations redéfinies échappent à cette règle puisque leur rôle est justement de redéfinir une méthode héritée ayant la même signature.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

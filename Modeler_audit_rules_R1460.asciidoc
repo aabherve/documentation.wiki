@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r1460]]
 R1460
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Une association publique venant d’un Classifier publique ne peut cibler un Classifier privé ou protégé.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -22,7 +22,7 @@ Une classe utilisant une association publique vers une classe privée n’aura p
 
 Le code Java ou C++ généré à partir d’une telle association donnera probablement des erreurs à la compilation.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

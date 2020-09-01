@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r1170]]
 R1170
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Le _Pin_ cible d’une _CallOperationAction_ doit être typé par le _Classifier_ qui définit l’__Operation__ appelée.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -22,7 +22,7 @@ Le _Pin_ cible d’une _CallOperationAction_ doit être typé par le _Classifier
 
 Le _Pin_ cible représente l’objet cible vers lequel la requête est envoyée. Le _Classifier_ de l’objet cible est utilisé afin de déterminer dynamiquement un comportement à invoquer. Cet objet constitue le contexte d’exécution de l’__Operation__.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

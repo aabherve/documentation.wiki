@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r1350]]
 R1350
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 La propriété ordering d’un _ObjectNode_ doit être cohérente avec la présence ou non d’un filtre de sélection.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -20,7 +20,7 @@ Détails
 
 Si un _ObjectNode_ à un filtre de sélection, alors la propriété ordering de cet _ObjectNode_ doit être « ordonnée », et vice versa.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

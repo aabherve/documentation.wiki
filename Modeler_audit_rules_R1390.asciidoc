@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r1390]]
 R1390
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 La valeur de la cardinalité maximum de l’__InputPin__ ne correspond pas à la valeur de la multiplicité maximum de l’__Attribut__ qu’il représente.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -20,7 +20,7 @@ Détails
 
 __Contrainte UML__: Le type, le type d’ordonnancement et la multiplicité des _InputPin_ doivent correspondre aux _Attributs_ du _Signal_ qu’ils représentent.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

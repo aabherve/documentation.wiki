@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r2840]]
 R2840
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Une transition doit avoir un seul des éléments suivants défini : Processed, Effects ou BehaviorEffet.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -20,7 +20,7 @@ Détails
 
 Une transition peut définir un comportement à effectuer lorsque la transition est activée, mais il ne peut y en avoir qu’un.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

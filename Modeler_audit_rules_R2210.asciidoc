@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r2210]]
 R2210
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Un _NameSpace_ feuille ne peut pas être hérité.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -20,7 +20,7 @@ Détails
 
 Un _NameSpace_ feuille (final) ne peut pas être dérivé.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

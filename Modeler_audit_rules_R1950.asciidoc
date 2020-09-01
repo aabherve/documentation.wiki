@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r1950]]
 R1950
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Les _Messages_ de type ‘reply’ ne peuvent pas invoquer une __Operation__.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -20,7 +20,7 @@ Détails
 
 Un _Message_ de type ‘reply’ est un _Message_ de réponse suite à l’invocation d’une __Operation__, il ne peut donc pas invoquer une autre __Operation__.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

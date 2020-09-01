@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r2270]]
 R2270
 -----
 
-<<#,>>
+
 
 [[summary]]
 Summary
@@ -12,7 +12,7 @@ Summary
 
 Chaque _Collaboration_ d’une _Operation_ doit avoir un nom différent.
 
-<<#,>>
+
 
 [[details]]
 Details
@@ -20,7 +20,7 @@ Details
 
 Les _Collaborations_ d’une _Opération_ doivent toutes avoir un nom différent pour pouvoir les distinguer.
 
-<<#,>>
+
 
 [[tips]]
 Tips

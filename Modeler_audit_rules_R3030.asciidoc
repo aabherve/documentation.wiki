@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r3030]]
 R3030
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -18,7 +18,7 @@ Une _Dependency_ de type _<<refine>>_ doit soit :
 
 \3) partir d'un _ModelElement_ et cibler un élément __Archimate__.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -26,7 +26,7 @@ Détails
 
 Une _Dependency_ de type _<<refine>>_ indique qu’un _ModelElement_ est utilisé pour raffiner un _Requirement_ ou une B_usinessRule__. Par exemple, un diagramme de__ UseCase __ou d’__Activité _peut être utilisé pour raffiner un_ Requirement_ fonctionnel basé sur du texte.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

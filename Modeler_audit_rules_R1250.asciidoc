@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r1250]]
 R1250
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Si un _ForkJoinNode_ a un _ObjectFlow_ dans ses flow d'entrée, il doit avoir un _ObjectFlow_ dans ses flow de sortie et vice versa. Cela s'applique aussi aux __ControlFlow__.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -25,7 +25,7 @@ __Contraintes UML__:
 
 Tous les types d’information qui rentrent dans un _ForkJoinNode_ ne doivent pas se perdre. De la même manière, toutes les informations sortantes d’un _ForkJoinNode_ ne doivent pas se créer.
 
-<<#,>>
+
 
 [[astuces]]
 Astuces

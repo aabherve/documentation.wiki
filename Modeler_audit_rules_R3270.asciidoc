@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r3270]]
 R3270
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Le _State_ d'un _BpmnItemAwareElement_ doit appartenir à la _GeneralClass_ qu'il représente.
 
-<<#,>>
+
 
 [[details]]
 Details

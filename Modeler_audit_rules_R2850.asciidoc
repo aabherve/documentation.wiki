@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r2850]]
 R2850
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Un élément ne peut pas avoir un lien _Dependency_ de type _<<usage>>_ vers lui-même.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -20,7 +20,7 @@ Détails
 
 Une _Dependency_ de type _<<usage>>_ sert à indiquer qu’un élément utilise un autre élément, et donc un élément qui s’utilise lui-même n’a pas de sens.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

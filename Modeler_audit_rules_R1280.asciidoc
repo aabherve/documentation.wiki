@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r1280]]
 R1280
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Les _Object Flows_ ne peuvent pas connecter des __Actions__.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -20,7 +20,7 @@ Détails
 
 Un _ObjectFlow_ est un lien d’activité qui ne passe que des objets et des jetons de données.
 
-<<#,>>
+
 
 [[astuces]]
 Astuces

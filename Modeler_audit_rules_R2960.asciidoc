@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r2960]]
 R2960
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Les _Dependency_ de type __<<synonym>>__, __<<antonym>>__, __<<homonym>>__, __<<related>>__, _<<context>>_ et _<<kind-of>>_ n’ont de sens qu’entre deux __Terms__.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -27,7 +27,7 @@ Plusieurs _Dependency_ sont utilisées dans un _Dictionary_ pour représenter de
 * _<<context>>_ spécifie que le sens d’un _Term_ n’est valable que dans le contexte d’un autre _Term_
 * _<<kind-of>>_ indique qu’un _Term_ est une spécialisation ou une precision d’un autre _Term_
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

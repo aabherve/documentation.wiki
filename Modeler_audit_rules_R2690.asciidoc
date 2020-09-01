@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r2690]]
 R2690
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Un élément ne peut pas avoir un _TemplateBinding_ vers lui-même.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -20,7 +20,7 @@ Détails
 
 Une classe template ne peut pas s’instancier elle-même.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

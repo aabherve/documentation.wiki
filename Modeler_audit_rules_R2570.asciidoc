@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r2570]]
 R2570
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Si un _Port_ est un _Port_ behavior, le type du _Port_ doit être le _Classifier_ auquel il appartient ou bien non défini.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -24,7 +24,7 @@ Cela revient à dire que le _Port_ est une instance du _Classifier_ lui-même.
 
 Si le type du _Port_ est défini, il doit donc être typé par le _Classifier_ lui-même pour que le modèle ait un sens.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

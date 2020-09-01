@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r2260]]
 R2260
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Chaque _Opération_ d’un _Classifier_ doit avoir une signature différente.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -20,7 +20,7 @@ Détails
 
 Une _Opération_ est identifiée grâce à sa signature, elle doit donc être unique dans un __Classifier__.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

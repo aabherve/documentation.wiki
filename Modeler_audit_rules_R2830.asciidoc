@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r2830]]
 R2830
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 La source d’une transition ne peut être un état final.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -20,7 +20,7 @@ Détails
 
 Un état final est le dernier état d’un objet, il ne peut pas cibler d’autres états.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

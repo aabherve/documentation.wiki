@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r2390]]
 R2390
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Un constructeur ne peut pas avoir de paramètres de retour.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -20,7 +20,7 @@ Détails
 
 Un constructeur est une méthode qui instancie un __Classifier__, et ne retourne rien.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

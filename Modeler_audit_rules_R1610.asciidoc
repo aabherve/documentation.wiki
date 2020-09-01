@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r1610]]
 R1610
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Les _GeneralClass_ ‘primitive’ ne peuvent pas contenir de machine à états.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -20,13 +20,13 @@ Détails
 
 Une _Class_ est primitive (aussi appelée élémentaire) si sa valeur ne peut être découpée et si ses instances ne sont pas gérées par l’application. Par exemple, integer et boolean sont des classes primitives.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils
 ++++++++
 
-<<#,>>
+
 
 [[si-vous-avez-une-classe-primitive-qui-contient-une-machine-à-états-vous]]
 Si vous avez une classe primitive qui contient une machine à états, vous

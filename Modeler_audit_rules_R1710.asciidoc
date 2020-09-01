@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r1710]]
 R1710
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Le champ ‘Expression’ d'un _Event_ de type _Time_ doit être défini, tandis que les champs ‘Called operation’ et ‘Instanciated signal’ doivent être vides.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -20,7 +20,7 @@ Détails
 
 Un _Event_ de type _Time_ définit une expression temporelle.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

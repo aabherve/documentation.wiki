@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r2610]]
 R2610
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Seuls les états sous-machine peuvent avoir des __ConnectionPointReferences__.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -20,7 +20,7 @@ Détails
 
 Un _ConnectionPointReference_ représenté une utilisation (en tant qu’appartenant à un état sous-machine) d’un point d’entrée/sortie défini dans la machine à états référencée par l’état sous-machine.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

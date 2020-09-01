@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r1660]]
 R1660
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Une _Enumération_ est toujours primitive.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -22,7 +22,7 @@ Les énumérations ne peuvent pas être décomposées et elles doivent être pri
 
 Les Enumeration sont primitives par défaut dans Modelio, seule une macro ou un module peut modifier cet état.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

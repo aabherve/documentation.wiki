@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r2410]]
 R2410
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Une Opération ne peut pas avoir les stéréotypes ‘constructeur’ et ‘destructeur’ à la fois.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -20,7 +20,7 @@ Détails
 
 Les stéréotypes constructeur et destructeur sont exclusifs entre eux : une méthode ne peut pas être à la fois un constructeur et le destructeur de la classe.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

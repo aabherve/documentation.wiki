@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r1540]]
 R1540
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Les _RepresentedFeature_ d’une _BindableInstance_ (Part) ne peuvent pas référencer la _BindableInstance_ elle même, directement ou indirectement.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -20,7 +20,7 @@ Détails
 
 Par exemple, dans le cas de trois _BindableInstances_ ‘A’, ‘B’ et ‘C’, si ‘A’ représente ‘B’, ‘B’ représente ‘C’, et ‘C’ représente ‘A’, au final ‘A’ représente ‘C’ indirectement, et ‘C’ représente ‘A’ directement, ce qui est faux.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

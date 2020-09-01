@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r1990]]
 R1990
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Le nom des _Attributes_ et des rôles d’un _Classifier_ doivent être uniques dans le _Classifier_ et ses _Classifiers_ hérités.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -22,7 +22,7 @@ Les _Attributes_ et les _AssociationEnd_ d’un _Classifier_ représentent des v
 
 Quand un _Classifier_ hérite d’un autre Classifier, ses propriétés sont héritées, et donc les noms des propriétés doivent être uniques non seulement dans le _Classifier_ lui-même mais aussi dans ses parents.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

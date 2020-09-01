@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r3180]]
 R3180
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Un élément BPMN ne peut pas avoir de _SequenceFlow_ vers lui-même.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -20,7 +20,7 @@ Détails
 
 Avoir un flux vers soi-même n’a pas de sens en BMPN.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

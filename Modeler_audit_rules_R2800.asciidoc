@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r2800]]
 R2800
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Un état initial ne peut avoir plus d’une transition sortante.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -20,7 +20,7 @@ Détails
 
 Les états initiaux sont des états temporaires et ne doivent cibler qu’un état, qui est le premier état d’un objet.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

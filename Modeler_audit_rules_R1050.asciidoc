@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r1050]]
 R1050
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Un _ActivityParameterNode_ doit avoir uniquement des _ActivityEdge_ entrants ou uniquement des _ActivityEdge_ sortants, mais il ne peut avoir les deux.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -22,7 +22,7 @@ Un _ActivityParameterNode_ doit avoir uniquement des _ActivityEdge_ entrants ou 
 
 Les _ActivityParameterNode_ sont des nœuds d’objet au début ou à la fin de flux qui fournissent un moyen d’accepter des entrées sur l’__Activity__ et un moyen de sortie d’une _Activity_ au travers des paramètres.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

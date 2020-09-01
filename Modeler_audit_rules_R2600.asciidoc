@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r2600]]
 R2600
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Une machine à états ou un état ne peut contenir plusieurs états avec le même nom.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -20,7 +20,7 @@ Détails
 
 Le nom d’un état doit être unique dans son conteneur. Avoir plusieurs états avec le même nom peut porter à confusion.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

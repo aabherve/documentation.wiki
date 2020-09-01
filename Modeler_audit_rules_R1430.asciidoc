@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r1430]]
 R1430
 -----
 
-<<#,>>
+
 
 [[résume]]
 Résume
@@ -12,7 +12,7 @@ Résume
 
 Les multiplicités d’un rôle d’association doivent être cohérentes. La multiplicité minimum ne peut être ‘*’ et elle ne peut être supérieure à la multiplicité maximum.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -20,7 +20,7 @@ Détails
 
 Il apparaît évident qu’une valeur minimum doive être inférieure à une valeur maximum. De plus si la valeur minimum est ‘*’, la valeur maximum ne peut pas être supérieure.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

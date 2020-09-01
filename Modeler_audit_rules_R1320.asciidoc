@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r1320]]
 R1320
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Un _ObjectFlow_ ne peut pas être à la fois multireceive et multicast.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -20,7 +20,7 @@ Détails
 
 Les propriétés multicast et multireceive sont utilisées avec des _ActivityPartitions_ pour modéliser des flux entre comportements qui sont la responsabilité d’objets déterminés par un mécanisme de type publication/souscription.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

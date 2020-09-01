@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r1200]]
 R1200
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Les flux entrants et sortants d’un _DecisionMergeNode_ doivent être du même type.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -23,7 +23,7 @@ __Contrainte UML__:
 * Les flux entrants et sortants d’un nœud de décision doivent être soit tous des _ControlFlow_ soit tous des __ObjectFlow__.
 * Les flux entrants et sortants d’un nœud de fusion doivent être soit tous des _ControlFlow_ soit tous des __ObjectFlow__.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

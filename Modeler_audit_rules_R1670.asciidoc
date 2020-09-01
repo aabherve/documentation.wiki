@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r1670]]
 R1670
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Un _EnumerationLiteral_ défini dans une _Enumeration_ doit avoir un nom unique.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -20,7 +20,7 @@ Détails
 
 Une énumération énumère plusieurs valeurs définies par leur nom, aussi appelées __EnumerationLiterals__. Ces propriétés doivent avoir des noms différents afin d’être différenciées entre elles.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

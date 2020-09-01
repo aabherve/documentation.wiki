@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r3050]]
 R3050
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Une _Dependency_ de type _<<part>>_ doit relier deux _Requirements_ ou deux __Goals__.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -20,7 +20,7 @@ Détails
 
 Une _Dependency_ de type _<<part>>_ sert à definir un sous-__Goal__ ou un sous-__Requirement__ d’un _Goal_ ou d’un _Requirement_ de plus haut niveau (par exemple, “stratégique” pour “opérationnel”).
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

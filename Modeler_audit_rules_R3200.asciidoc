@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r3200]]
 R3200
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Un _LinkThrowEvent_ doit avoir le même nom que le _LinkCatchEvent_ auquel il est relié.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -26,7 +26,7 @@ Le gain de lisibilité attendu est conditionné par l'utilisation d'un nommage u
 
 La règle R3200 veille précisément à ce que les noms des _LinkThrowEvent/LinkCatchEvent_ associés soient les mêmes.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

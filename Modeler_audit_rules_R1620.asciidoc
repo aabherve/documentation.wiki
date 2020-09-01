@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r1620]]
 R1620
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Un _Classifier_ concret ne peut pas avoir des méthodes abstraites.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -20,7 +20,7 @@ Détails
 
 Une classe possédant des méthodes abstraites ne peut pas être instanciée et est donc forcément abstraite.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

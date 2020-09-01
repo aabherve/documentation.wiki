@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r3190]]
 R3190
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Un lien _DataAssociation_ ne peut pas cibler un _DataInput_ ni venir d’un __DataOutput__.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -20,7 +20,7 @@ Détails
 
 Les nœuds de type _DataInput_ envoient des données tandis que les nœuds de type _DataOutput_ reçoivent des données.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

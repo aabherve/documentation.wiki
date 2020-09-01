@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r2780]]
 R2780
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Une transition sortant d’un pseudo state ne peut pas avoir de trigger (sauf dans le cas de celle venant d’un initial state).
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -20,7 +20,7 @@ Détails
 
 Un pseudo state est un état temporaire, les transitions en sortant ne devraient pas avoir de trigger.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

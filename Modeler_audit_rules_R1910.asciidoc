@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r1910]]
 R1910
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Un _Link_ qui instancie une _Association_ doit être cohérent avec les propriétés de cette __Association__.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -23,7 +23,7 @@ Quand un _Link_ instancie une __Association__, il doit respecter les conditions 
 * Le nom du _Link_ doit correspondre au nom de l’__Association__.
 * Les _LinkEnd_ doivent avoir le même nom de rôle ainsi que les mêmes propriétés que les _AssociationEnd_ correspondantes.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

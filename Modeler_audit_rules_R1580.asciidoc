@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r1580]]
 R1580
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Les __Attributes__, _Associations_ et _Operations_ ne peuvent pas être simultanément ‘__abstract’__ et ‘__class’__.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -22,7 +22,7 @@ Le statut ‘__class’__ d’un __Attribute__, d’une Association, ou d’une 
 
 Le statut ‘__abstract’__, par définition, stipule qu’un élément ne peut être instancié. Les deux statuts sont donc incompatibles et ne peuvent pas être vrais en même temps.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

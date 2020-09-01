@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r1190]]
 R1190
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Un nœud _DecisionMerge_ devrait être utilisé soit en tant que nœud de décision, soit en tant que nœud de fusion.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -30,7 +30,7 @@ image:images/Modeler_audit_rules_R1190_image002.png[image]
 
 Ce deuxième diagramme d’exemple permet par exemple d’exprimer plus facilement et plus clairement que le premier nœud est en charge de réunir le résultat des deux analyses (par exemple : on garde le résultat le plus probant) et que le deuxième nœud prend une décision en fonction de cette réunion (par exemple : continuer si le résultat dépasse un certain seuil). Ceci est plus difficilement exprimable sur le premier diagramme d’exemple.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils

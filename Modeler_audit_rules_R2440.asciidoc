@@ -1,10 +1,10 @@
-<<#,>>
+
 
 [[r2440]]
 R2440
 -----
 
-<<#,>>
+
 
 [[résumé]]
 Résumé
@@ -12,7 +12,7 @@ Résumé
 
 Une _Opération_ ne peut pas appartenir à une __Enumération__.
 
-<<#,>>
+
 
 [[détails]]
 Détails
@@ -20,7 +20,7 @@ Détails
 
 Une _Enumération_ ne peut contenir que des littéraux.
 
-<<#,>>
+
 
 [[conseils]]
 Conseils
